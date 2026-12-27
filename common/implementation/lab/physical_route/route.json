@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "seeds": [
+    1701,
+    2879
+  ],
+  "steps": 450,
+  "batch": 64,
+  "lr": 0.001,
+  "snr": [
+    5,
+    15,
+    25
+  ],
+  "modes": [
+    "local",
+    "channel",
+    "noise",
+    "stable",
+    "support",
+    "content",
+    "context",
+    "full"
+  ],
+  "taps": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3
+  ],
+  "study": "rank mean sensitivity and attenuation damage over 5/15/25 dB separately in discovery and replication. Train discovery targets; condition only on reference bands present in both historical groups. Freeze before test.",
+  "guidance": "Use estimated linear channel after scalar equalization. Enable if history payload prediction MSE improves over identity for every SNR pooled across four discovery-independent validation receivers. Always report unguided pair as a control.",
+  "fit": {
+    "rx": [
+      40,
+      41,
+      42,
+      43
+    ],
+    "known": 100,
+    "unknown": 130,
+    "support": 5000,
+    "query": 5100
+  },
+  "hold1": {
+    "rx": [
+      80,
+      81,
+      82,
+      83
+    ],
+    "known": 400,
+    "unknown": 410,
+    "support": 5520,
+    "query": 5530
+  },
+  "hold2": {
+    "rx": [
+      84,
+      85,
+      86,
+      87
+    ],
+    "known": 422,
+    "unknown": 432,
+    "support": 5800,
+    "query": 5810
+  },
+  "score": "SatIQ released mean real-anchor cosine distance; strict historical per-method/seed/SNR 0.5% worst-RX cutoff. Five genuine supports each. Same test packet for both branches. Test risk target 1%.",
+  "sourceRevision": "db821637f0926b16e6081ad283171cb2693734fe"
+}

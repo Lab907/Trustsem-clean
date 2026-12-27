@@ -1,0 +1,19 @@
+{
+  "method": "diff16",
+  "controls": ["original", "fixed32"],
+  "semantic_targets": [1, 2, 4],
+  "rf_targets": [1, 2, 7],
+  "reference_bands": [[4], [1]],
+  "reverse_schedule": [59, 51, 42, 34, 25, 17, 8, 0],
+  "candidates": 2,
+  "observation_updates_during_sampling": 0,
+  "terminal_observation_updates_per_candidate": 16,
+  "residual_rms_cap": 0.75,
+  "artifact_directory": "fixed_projection_gdp/results",
+  "backbones_sha256": "e2137a01c3d376b461713e860427005b70ba1a40667c63e10db2853852fb4031",
+  "thresholds_sha256": "ee844c05fde383356a4b58b9579bdc96eb6654382be36d76dec8504aeff40c89",
+  "weights_sha256": {
+    "1701": "02df0e70ab27b606bddb255289018dec834ab13f1af9bb5ced68746eb1a42c23",
+    "2879": "2169b8b34333bad3d58f6ac43c9c4f2e0393b3cc9994b4a5f380693258b8e535"
+  }
+}

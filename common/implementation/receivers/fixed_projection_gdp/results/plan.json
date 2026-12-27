@@ -1,0 +1,116 @@
+{
+  "seeds": [
+    1701,
+    2879
+  ],
+  "snr_db": [
+    5,
+    15,
+    25
+  ],
+  "historical_fit": [
+    40,
+    41,
+    42,
+    43
+  ],
+  "archive_replay": [
+    820,
+    821,
+    822,
+    823,
+    824,
+    825,
+    826,
+    827,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835
+  ],
+  "fresh_receivers": [
+    880,
+    881,
+    882,
+    883,
+    884,
+    885,
+    886,
+    887,
+    888,
+    889,
+    890,
+    891,
+    892,
+    893,
+    894,
+    895
+  ],
+  "new_tx_start": 11200,
+  "new_hardware_seed": 30178801,
+  "new_images_seed": 30178802,
+  "targets": [
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      2,
+      7
+    ]
+  ],
+  "references": [
+    [
+      4
+    ],
+    [
+      1
+    ]
+  ],
+  "support_per_identity": 5,
+  "updates": 108,
+  "families": [
+    "diffusion",
+    "gaussian"
+  ],
+  "auxiliary_condition_variants": [
+    "channel",
+    "channel_noise",
+    "channel_reference",
+    "channel_support"
+  ],
+  "main": "full vs same projected RF + single semantic GDP without generation; same-condition Gaussian",
+  "order": "RF projection first; centered dual-branch residual; one semantic GDP correction on final candidate",
+  "conditioning": "Observed full receiver, explicit bounded RF projection, standard t; no optional donor blocks",
+  "draw_count": 2,
+  "reverse_steps": 8,
+  "relative_rms": 0.75,
+  "warm_start": "family-specific 3017 full checkpoint",
+  "strength": 1.0,
+  "quality_mse": 0.014662153320387006,
+  "historical_far_cap": 0.02,
+  "diagnostic_unknown_per_cell": 5,
+  "fixed_before_evaluation": true,
+  "sources": {
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\fixed_projection_gdp\\run_fixed.py": "14eaa197642e4a35ba58d890d4d012ea751957c697209b88acfa1b1e82ad1bdb",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\run.py": "e37b37bedb7c72c7efbc8d30408b7051e959a121d91117b3c6bfa35b7508b26c",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\physical_route\\condition_retest_3017\\experiment.py": "6186640744e3665964dfa4695e0152b97ebd0203f70416f60a7989f58863af5f",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\radio.py": "4d1b5f69fc8c25aa21cda6447785fed1d09748c7ce7c17374195459ccf6a8509",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\generators.py": "188b38fde5318379189cf260e76b31db46ecc4dded333d2370440e7ebd4d9f3e",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\scoring.py": "dec6b3543b450dbbc02ce91840998d584a45e6377d435723fc56edf60f1165a6",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\physical_route\\receiver.py": "a1add7ad1881b627329958568df61d07f5fe84d21d92782b4c180c163b10ce24",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\physical_route\\model.py": "c30390d20cae17cf7b18978323b3096bcfb56c8597eb6194f565160f7f54cc23",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\results\\receivers.pt": "e2137a01c3d376b461713e860427005b70ba1a40667c63e10db2853852fb4031",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\physical_route\\band_rule_lock_20261207\\fixed_suite\\c69dc80ca4f2\\policy.json": "ee195799955952cf72232a71b5dbe35de0ddfd486566e5d519caa34d8984f289",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\absolute_joint\\fresh\\selection.json": "d7fd6e078e75fedb60a6c779606bc8e61031a2f95a96f456035aad86c8a6f68b",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\absolute_joint\\fresh\\images.json": "37fc86b2c2f6cb77c9b89d642a8a199a34b7d2b1574b11a242d532ea064cb6df",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\physical_route\\band_rule_lock_20261207\\fixed_suite\\c69dc80ca4f2\\models_1701.pt": "58b6632310fcdb2a927f19f26a9d7994fe022a3b3c5d50f36456b4e29675077e",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\physical_route\\band_rule_lock_20261207\\fixed_suite\\c69dc80ca4f2\\models_2879.pt": "4aa66039784f7865175c931bf55bb2063a86ac5a8ef4e76f6d7348554e25cd5d"
+  }
+}

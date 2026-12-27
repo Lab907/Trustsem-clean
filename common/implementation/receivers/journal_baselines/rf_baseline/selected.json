@@ -1,0 +1,43 @@
+{
+  "method": "DeepCRF transfer",
+  "paper": "10.1109/TIFS.2024.3515796",
+  "snr_db": 7.9,
+  "support_per_identity": 5,
+  "primary_query_measurements": 4,
+  "sensitivity_query_measurements": [
+    1,
+    20
+  ],
+  "semantics": "CSIPayload 52-tone channel MMSE, fitted mix=0.5, single packet",
+  "cutoffs": {
+    "1": -0.8079222440719604,
+    "4": -0.9509650468826294,
+    "20": -0.9695158004760742
+  },
+  "companion_cutoffs": {
+    "cddm": -0.05801813676953316,
+    "hifi": -0.06076066568493843,
+    "csi20": -0.43747466802597046,
+    "full": -0.1266777217388153
+  },
+  "calibration_unknown_budget": [
+    56,
+    4096
+  ],
+  "weights_sha256": "a823f20483e2d05c7f42ddc8bd7a055ea88f73f58c4178c34239c253f80f733c",
+  "future_receivers": [
+    33700,
+    33715
+  ],
+  "future_tx_start": 360000,
+  "hardware_seed": 412187,
+  "images_seed": 412188,
+  "snr_sweep": [
+    5,
+    7.9,
+    10,
+    15,
+    20,
+    25
+  ]
+}

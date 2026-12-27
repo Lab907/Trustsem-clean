@@ -1,0 +1,22 @@
+{
+  "entry_point": "snr_operating_point.compact_8db.load_selected",
+  "snr_db": 8,
+  "calibration_snr_db": 7.9,
+  "calibration_lock": "selected.lock.json",
+  "calibration_lock_sha256": "4453f47259782f6ed2b729763877dbf4e6d229928d5c027e76114922896ce064",
+  "loader_sha256": "f3c26f824c1ccfbacb1043c796208940538d3ddf064d6e29f903588a15715a89",
+  "results_file": "paired_8_10/results.json",
+  "results_sha256": "e3231f4a4c4983cf148d64b2a95d87aa23c8460cccbf41d6cad0cf948e5b9b82",
+  "packet_file": "paired_8_10/packet_flags.npz",
+  "packet_sha256": "343f0b38f82cce81edc7fb3a4fe00e5adb3a02da76f0c3f6f28022ddce3af486",
+  "runtime_source_transitions": {
+    "default_receiver.py": {
+      "previous": "7051c9593a30c69fcf44dd145678a66cfca34c2cce98e0fc316a0b61f88f109b",
+      "active": "5b4c883b559d8995023422e6f4fbccac12a70640bb7fa47d15d1883211e4c67a"
+    },
+    "compact_inputs/factory.py": {
+      "previous": "6f3bbc3de0d66c17e684499d7a8819a5c7dd7f1bfa0a15f80aaf63a80162adf4",
+      "active": "cdbd0995d570a6a9a30d691636e307712bd2e4a1eb201d7e57465e99361d64f6"
+    }
+  }
+}

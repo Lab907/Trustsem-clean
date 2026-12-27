@@ -1,0 +1,25 @@
+{
+  "scope": "Real archived Wi-Fi preambles and received hard payloads. Component transfer, without synthesizing soft observations or pairing by row order.",
+  "archive_sha256": "0c96973c858aeefd29e170695ac5066615a28407cd085dca1923a40bf4eeabec",
+  "threshold_calibration_receivers": [3, 4],
+  "evaluation_receivers": [5, 6],
+  "enrolled_transmitters": [1, 2],
+  "calibration_unknown": [5],
+  "evaluation_unknown": [3, 4],
+  "rf_calibration_support_fraction": [0.02, 0.12],
+  "rf_calibration_query_fraction": [0.25, 0.45],
+  "rf_evaluation_support_fraction": [0.52, 0.62],
+  "rf_evaluation_query_fraction": [0.75, 0.99],
+  "anchors_per_identity": 5,
+  "queries_per_link": 256,
+  "calibration_far_target": 0.02,
+  "rf_frontend": "Per block, assume two 64-point Wi-Fi LTF repetitions. Circularly align to the public time-domain LTF by summed squared correlation; normalize the complex pilot gain. Fit the seven shifts and their conjugates at native resolution. Interpolate both residual waveforms to 256 before identical frozen three-band masking, RMS budget and identity scoring. Use raw support in both arms.",
+  "ltf_reference": "https://github.com/bastibl/gr-ieee802-11/blob/maint-3.10/lib/equalizer/base.cc",
+  "semantic_baseline": "One complete, hash-matched received codeword per unique source; use the capture codec and its matched original. Report means across distinct images, conditional on complete reception.",
+  "semantic_missing_fragment_main": {
+    "unit": "One logged transmission round with missing fragments; equal weight per round.",
+    "mse_max_inclusive": 0.0002524771844036877,
+    "controls": ["zero", "mean", "gaussian"],
+    "proposed": "diffusion_obs16"
+  }
+}

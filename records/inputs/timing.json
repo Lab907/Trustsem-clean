@@ -1,0 +1,23 @@
+{
+  "step": 3500,
+  "device": "NVIDIA GeForce RTX 3060",
+  "dtype": "float32",
+  "batch": 1,
+  "timed_per_arm": 32,
+  "warmup_per_receiver": 2,
+  "receivers": [
+    33700,
+    33705,
+    33710,
+    33715
+  ],
+  "parameters": {
+    "shared": 51468,
+    "independent_joint_state": 51528
+  },
+  "published_median_ms": {
+    "shared": 567.4517999999971,
+    "independent_joint_state": 590.0839499999933
+  },
+  "provenance": "Original 3500-step result table (both medians verified against its archived CSV output and the paper). The original per-packet latency series is unavailable."
+}

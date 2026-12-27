@@ -1,0 +1,36 @@
+{
+  "method": "compact dual-branch receiver",
+  "arm": "drop57",
+  "keep_channel": false,
+  "updates": 0,
+  "denoiser_inputs": [
+    "目标带局部 I/Q",
+    "同包实收参考带",
+    "注册包 RF 子带均值",
+    "粗图 RGB",
+    "本包对数噪声功率",
+    "515 维注册背景"
+  ],
+  "semantic_observation_condition": "实收载荷 y，GDP 使用估计信道 A，每候选末端 16 次",
+  "fixed_rf_projection": true,
+  "explicit_pilot_direction": false,
+  "explicit_timestep": false,
+  "trainable_architecture_parameter_counts": {
+    "original": 61934,
+    "drop57": 51468
+  },
+  "source_lock": "dual_branch.lock.json",
+  "files": {
+    "dual_branch.lock.json": "73dbae7455e952c44f1ccca48e8db363360bf9a0f02605fce60b0ce11c2989ed",
+    "default_receiver.py": "71f606b27882be14005154dcdde7f1a909eec3af9639192791c81dbeace82d3d",
+    "compact_inputs/model.py": "c458a929201621614ce109db8844dea3e057d767c1212299e196f27a1b938725",
+    "compact_inputs/factory.py": "15e0f159da2f32ed3eaa297a179244b9a283dc83e756518fef231e03ad375de2",
+    "compact_inputs/default_receiver_v1.source": "a11a00e7dd0dbc31f7f743cfcf8c173ef2ecb9092500fe61e9dc7662fa107741",
+    "compact_inputs/results/plan.json": "3789f40104c253eb204cbbe7beaa113acd9740cf4305cdce3338b871aba06ae4",
+    "compact_inputs/results/selection.json": "63abccc24bcd762b6d3430d15b2e5487e6bda46d5b8509cb6cf690b9f7e7c78f",
+    "compact_inputs/results/decision.json": "269fb6bf3810cc1225fa53f02d1a8682d5fe35d0757c6e918b9653e0e6c5fd0c",
+    "compact_inputs/results/confirmation/confirmation_images.json": "b829540ebc5ef9eee2ba870a63ea9207ed6a86e9ac491ee59f9fd437e7b3c39b",
+    "compact_inputs/results/confirmation/metrics.json": "5fd94886bf9cbcc2b6f0cae43dee5694330629e526b3d8c233c926be20ffa27e",
+    "compact_inputs/results/verification.json": "f8663a47abd52f36dfc20906dcec20c276bd4b98348f7ed11a925f0389cdf2aa"
+  }
+}

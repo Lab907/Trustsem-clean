@@ -1,0 +1,49 @@
+{
+  "prefix": "20260919-215256",
+  "profiles": {
+    "grey": {
+      "checkpoint": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_grey\\model\\full_snr20_awgn.pth",
+      "checkpoint_sha256": "1eadfd873875c2cf3ad5ac700533c94a1eb062283e3ebe9dad8ab9901f89511f",
+      "model_config": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_grey\\model\\model_config.json",
+      "reference_bank": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_grey\\data\\input_gray_uint8.npy",
+      "capture_binding_evidence": null,
+      "source_evidence": [
+        {
+          "path": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_grey\\src\\jscc_payload\\model.py",
+          "sha256": "e92ad8a850556a2993d2b897e04fa5cfc36c0fb1d8c13a70f0c77d55523d427b"
+        },
+        {
+          "path": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_grey\\src\\jscc_payload\\encoder.py",
+          "sha256": "ac779c4dfbebc6e2b39acdddaf720600b9de47ce06340f4a7cb80aadf983ffdb"
+        },
+        {
+          "path": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_grey\\model\\model_config.json",
+          "sha256": "73e7825208ab222f2f917a39fc1e78dac4a5ce9af62e2e0db704f1725317dbbf"
+        }
+      ]
+    },
+    "rgb": {
+      "checkpoint": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_color\\model\\full_rgb_snr20_awgn.pth",
+      "checkpoint_sha256": "81d69af3641a4dcc33ef881b35dce55f8c8f4307002e7d261f4b884989ecec27",
+      "model_config": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_color\\model\\model_config.json",
+      "reference_bank": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_color\\data\\selected_rgb_uint8.npy",
+      "capture_binding_evidence": "User explicitly confirmed this captured dataset used the color/RGB encoder model in the current conversation.",
+      "source_evidence": [
+        {
+          "path": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_color\\src\\jscc_payload\\model.py",
+          "sha256": "5e4145418a6866a2c3ea8c87b1a395023f6d67af601f04802a49d7a75a4d4124"
+        },
+        {
+          "path": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_color\\src\\jscc_payload\\encoder.py",
+          "sha256": "9aa2160057f35e4d7391543ebf5afcc3c206ca3ed71706c458dc7ce85b7470b4"
+        },
+        {
+          "path": "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\1-Jetson_JSCC_Payload_Encoder_color\\model\\model_config.json",
+          "sha256": "7c5345ae640299bd17726a859091930889dac37698f28796c8a72efd66f23014"
+        }
+      ]
+    }
+  },
+  "note": "User confirmed actual captures use the RGB model. Grey remains optional compatibility/testing only. Existing source bank images are not assumed to be capture ground truth without source association evidence.",
+  "capture_profile": "rgb"
+}

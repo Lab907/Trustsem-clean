@@ -1,0 +1,302 @@
+﻿original,clean
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\research\condition_combinations_3017\journal_baselines\journal_single_task\capture_table5.py,01-offline training/_lib/capture_training.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\select_architecture_steps.py,01-offline training/_lib/train_backbones.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\train_architectures.py,01-offline training/_lib/train_backbones.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\tmp\capture_equal_risk.py,02-online run/_lib/capture_baselines.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\research\condition_combinations_3017\journal_baselines\journal_single_task\capture_table5.py,02-online run/_lib/capture_images.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\research\condition_combinations_3017\real_capture_compatibility\measured_missing.py,02-online run/_lib/capture_images.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\replay_capture.py,02-online run/_lib/capture_trust.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\run_tables.py,02-online run/_lib/controls.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\run_tables.py,02-online run/_lib/evaluate.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\run_tables.py,02-online run/_lib/receiver.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\replay_simulation.py,02-online run/_lib/simulation.py
+D:\newTrust\reports\figures_02_05\replay_tables.py,02-online run/_lib/simulation.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\render_figures.py,03-Figures/_lib/render.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\render_figures.py,03-Figures/_lib/style.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\fixed_projection_gdp\results\weights_1701.pt,04-Output Data/checkpoints/02df0e70ab27-weights_1701.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\time_background\results\weights_2879.pt,04-Output Data/checkpoints/0344bc48c950-weights_2879.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\snr_operating_point\semantic_wiener_prior.pt,04-Output Data/checkpoints/05a08a918cce-semantic_wiener_prior.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\weights.pt,04-Output Data/checkpoints/1a70fef660ea-weights.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\fixed_projection_gdp\results\weights_2879.pt,04-Output Data/checkpoints/2169b8b34333-weights_2879.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\time_background\results\weights_1701.pt,04-Output Data/checkpoints/2245f1156076-weights_1701.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\fingerprint_readout\readout.pt,04-Output Data/checkpoints/2a0c5edba000-readout.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\results\candidates\model_1701_567.pt,04-Output Data/checkpoints/341fb46c8a03-model_1701_567.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\joint_training\results\rounded_55_40_05.pt,04-Output Data/checkpoints/35c33a1f1803-rounded_55_40_05.pt
+D:\newTrust\algorithms\dual_wavelet_lab\assets\squeeze.pth,04-Output Data/checkpoints/4a5350f23600-squeeze.pth
+D:\newTrust\algorithms\project\dual_wavelet_lab\assets\squeeze.pth,04-Output Data/checkpoints/4a5350f23600-squeeze.pth
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\semantic_guidance\weights.pt,04-Output Data/checkpoints/521590d345dc-weights.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\results\codec.pt,04-Output Data/checkpoints/5b803ab2bcbf-codec.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\chapter_no_review\rf_low_snr_results\rf_subband.pt,04-Output Data/checkpoints/69b8b079891c-rf_subband.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\iq_weights.pt,04-Output Data/checkpoints/7dc8cb9e7132-iq_weights.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\measured_components\measured_mask_denoiser.pt,04-Output Data/checkpoints/80907512ffdc-measured_mask_denoiser.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\literature_table5_results\capture_image_adapters.pt,04-Output Data/checkpoints/862e586758c7-capture_image_adapters.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\composed_receivers\commin\inn.pt,04-Output Data/checkpoints/86522bb20092-inn.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\results\rf.pt,04-Output Data/checkpoints/95f131738ac5-rf.pt
+D:\newTrust\algorithms\dual_wavelet_lab\assets\hub\checkpoints\squeezenet1_1-b8a52dc0.pth,04-Output Data/checkpoints/b8a52dc049b6-squeezenet1_1-b8a52dc0.pth
+D:\newTrust\algorithms\project\dual_wavelet_lab\assets\hub\checkpoints\squeezenet1_1-b8a52dc0.pth,04-Output Data/checkpoints/b8a52dc049b6-squeezenet1_1-b8a52dc0.pth
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\表4步数选择\step_3500.pt,04-Output Data/checkpoints/backbones-3500.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\results\candidates\model_1701_0.pt,04-Output Data/checkpoints/c963ae57e261-model_1701_0.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\composed_receivers\semantic_preamble\weights.pt,04-Output Data/checkpoints/cbf850b52a24-weights.pt
+D:\newTrust\algorithms\dual_wavelet_lab\physical_route\condition_retest_3017\full_context_results\historical_features.pt,04-Output Data/checkpoints/d43846a9248e-historical_features.pt
+D:\newTrust\algorithms\project\research\condition_combinations_3017\snr_operating_point\selected_gate.pt,04-Output Data/checkpoints/da590a42f8b5-selected_gate.pt
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\dual_wavelet_lab\results\receivers.pt,04-Output Data/checkpoints/e2137a01c3d3-receivers.pt
+D:\newTrust\algorithms\dual_wavelet_lab\results\receivers.pt,04-Output Data/checkpoints/e2137a01c3d3-receivers.pt
+D:\newTrust\data\capture_codec\model\full_rgb_snr20_awgn.pth,04-Output Data/checkpoints/full_rgb_snr20_awgn.pth
+D:\newTrust\data\capture_inputs\decoder.pt,04-Output Data/checkpoints/wifi-decoder.pt
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\train_architectures.py,common/backbones.py
+D:\newTrust\algorithms\dual_wavelet_lab\assets\lpips-0.1.4-py3-none-any.whl,common/implementation/lab/assets/lpips-0.1.4-py3-none-any.whl
+D:\newTrust\algorithms\dual_wavelet_lab\foundation.py,common/implementation/lab/foundation.py
+D:\newTrust\algorithms\project\dual_wavelet_lab\foundation.py,common/implementation/lab/foundation.py
+D:\newTrust\algorithms\dual_wavelet_lab\generators.py,common/implementation/lab/generators.py
+D:\newTrust\algorithms\dual_wavelet_lab\paper_kernels.py,common/implementation/lab/paper_kernels.py
+D:\newTrust\algorithms\project\dual_wavelet_lab\paper_kernels.py,common/implementation/lab/paper_kernels.py
+D:\newTrust\algorithms\dual_wavelet_lab\physical_route\__init__.py,common/implementation/lab/physical_route/__init__.py
+D:\newTrust\algorithms\dual_wavelet_lab\physical_route\band_rule_lock_20261207\fixed_suite\c69dc80ca4f2\policy.json,common/implementation/lab/physical_route/band_rule_lock_20261207/fixed_suite/c69dc80ca4f2/policy.json
+D:\newTrust\algorithms\dual_wavelet_lab\physical_route\band_rule_lock_20261207\results\winning_profile.json,common/implementation/lab/physical_route/band_rule_lock_20261207/results/winning_profile.json
+D:\newTrust\algorithms\dual_wavelet_lab\physical_route\condition_retest_3017\experiment.py,common/implementation/lab/physical_route/condition_retest_3017/experiment.py
+D:\newTrust\algorithms\dual_wavelet_lab\physical_route\condition_retest_3017\plan.json,common/implementation/lab/physical_route/condition_retest_3017/plan.json
+D:\newTrust\algorithms\dual_wavelet_lab\physical_route\model.py,common/implementation/lab/physical_route/model.py
+D:\newTrust\algorithms\dual_wavelet_lab\physical_route\pwc_gate.py,common/implementation/lab/physical_route/pwc_gate.py
+D:\newTrust\algorithms\dual_wavelet_lab\physical_route\receiver.py,common/implementation/lab/physical_route/receiver.py
+D:\newTrust\algorithms\dual_wavelet_lab\physical_route\route.json,common/implementation/lab/physical_route/route.json
+D:\newTrust\algorithms\dual_wavelet_lab\protocol.json,common/implementation/lab/protocol.json
+D:\newTrust\algorithms\dual_wavelet_lab\radio.py,common/implementation/lab/radio.py
+D:\newTrust\algorithms\project\dual_wavelet_lab\radio.py,common/implementation/lab/radio.py
+D:\newTrust\algorithms\dual_wavelet_lab\scoring.py,common/implementation/lab/scoring.py
+D:\newTrust\algorithms\project\dual_wavelet_lab\scoring.py,common/implementation/lab/scoring.py
+D:\newTrust\algorithms\project\0_v17_core\configs\section4\20260919-215256-semantic-decoder.json,common/implementation/project/0_v17_core/configs/section4/20260919-215256-semantic-decoder.json
+D:\newTrust\algorithms\project\0_v17_core\section4\contracts.py,common/implementation/project/0_v17_core/section4/contracts.py
+D:\newTrust\algorithms\project\0_v17_core\section4\ingest\__init__.py,common/implementation/project/0_v17_core/section4/ingest/__init__.py
+D:\newTrust\algorithms\project\0_v17_core\section4\ingest\api.py,common/implementation/project/0_v17_core/section4/ingest/api.py
+D:\newTrust\algorithms\project\0_v17_core\section4\ingest\artifacts.py,common/implementation/project/0_v17_core/section4/ingest/artifacts.py
+D:\newTrust\algorithms\project\0_v17_core\section4\o2_session\__init__.py,common/implementation/project/0_v17_core/section4/o2_session/__init__.py
+D:\newTrust\algorithms\project\0_v17_core\section4\o2_session\units.py,common/implementation/project/0_v17_core/section4/o2_session/units.py
+D:\newTrust\algorithms\project\0_v17_core\section4\paths.py,common/implementation/project/0_v17_core/section4/paths.py
+D:\newTrust\algorithms\project\0_v17_core\section4\rf\__init__.py,common/implementation/project/0_v17_core/section4/rf/__init__.py
+D:\newTrust\algorithms\project\0_v17_core\section4\rf\api.py,common/implementation/project/0_v17_core/section4/rf/api.py
+D:\newTrust\algorithms\project\0_v17_core\section4\semantic\decoder.py,common/implementation/project/0_v17_core/section4/semantic/decoder.py
+D:\newTrust\algorithms\project\dual_wavelet_lab\assets\lpips-0.1.4-py3-none-any.whl,common/implementation/project/dual_wavelet_lab/assets/lpips-0.1.4-py3-none-any.whl
+D:\newTrust\algorithms\project\dual_wavelet_lab\protocol.json,common/implementation/project/dual_wavelet_lab/protocol.json
+D:\newTrust\algorithms\project\outputs\section4\20260919-232459-o2-acquisition-ledger\20260919-232459-attempt-links.jsonl,common/implementation/project/outputs/section4/20260919-232459-o2-acquisition-ledger/20260919-232459-attempt-links.jsonl
+D:\newTrust\algorithms\project\research\condition_combinations_3017\active_method.json,common/implementation/receivers/active_method.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\active_receiver.py,common/implementation/receivers/active_receiver.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\chapter_no_review\quality8.py,common/implementation/receivers/chapter_no_review/quality8.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\chapter_no_review\replay.py,common/implementation/receivers/chapter_no_review/replay.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\combine_receivers\run_pair.py,common/implementation/receivers/combine_receivers/run_pair.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\common_thresholds.py,common/implementation/receivers/common_thresholds.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\compact_inputs\default_receiver_v1.source,common/implementation/receivers/compact_inputs/default_receiver_v1.source
+D:\newTrust\algorithms\project\research\condition_combinations_3017\compact_inputs\experiment.py,common/implementation/receivers/compact_inputs/experiment.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\compact_inputs\factory.py,common/implementation/receivers/compact_inputs/factory.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\compact_inputs\model.py,common/implementation/receivers/compact_inputs/model.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\compact_inputs\release.json,common/implementation/receivers/compact_inputs/release.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\compact_inputs\results\confirmation\confirmation_images.json,common/implementation/receivers/compact_inputs/results/confirmation/confirmation_images.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\compact_inputs\results\confirmation\metrics.json,common/implementation/receivers/compact_inputs/results/confirmation/metrics.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\compact_inputs\results\decision.json,common/implementation/receivers/compact_inputs/results/decision.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\compact_inputs\results\plan.json,common/implementation/receivers/compact_inputs/results/plan.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\compact_inputs\results\selection.json,common/implementation/receivers/compact_inputs/results/selection.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\compact_inputs\results\verification.json,common/implementation/receivers/compact_inputs/results/verification.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\correction_budget\sweep.py,common/implementation/receivers/correction_budget/sweep.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\cost_selection\select_method.py,common/implementation/receivers/cost_selection/select_method.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\current_receiver.json,common/implementation/receivers/current_receiver.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\current_receiver.py,common/implementation/receivers/current_receiver.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\default_receiver.py,common/implementation/receivers/default_receiver.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\design.py,common/implementation/receivers/design.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\dual_branch.lock.json,common/implementation/receivers/dual_branch.lock.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\factorial_inputs\design_train.py,common/implementation/receivers/factorial_inputs/design_train.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\factorial_inputs\evaluate.py,common/implementation/receivers/factorial_inputs/evaluate.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\fixed_projection_gdp\results\plan.json,common/implementation/receivers/fixed_projection_gdp/results/plan.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\fixed_projection_gdp\results\thresholds.json,common/implementation/receivers/fixed_projection_gdp/results/thresholds.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\fixed_projection_gdp\run_fixed.py,common/implementation/receivers/fixed_projection_gdp/run_fixed.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\full_timestep\trial.py,common/implementation/receivers/full_timestep/trial.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\global_fixed_weights\search.py,common/implementation/receivers/global_fixed_weights/search.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\inference_bands.lock.json,common/implementation/receivers/inference_bands.lock.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\input_budget_search\search.py,common/implementation/receivers/input_budget_search/search.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\diffusion_only\evaluate_yin.py,common/implementation/receivers/journal_baselines/diffusion_only/evaluate_yin.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\diffusion_only\yin.py,common/implementation/receivers/journal_baselines/diffusion_only/yin.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\direct_tasks\task_models.py,common/implementation/receivers/journal_baselines/direct_tasks/task_models.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\dual_active\confirm.py,common/implementation/receivers/journal_baselines/dual_active/confirm.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\dual_active\confirmation.json,common/implementation/receivers/journal_baselines/dual_active/confirmation.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\dual_active\evaluate.py,common/implementation/receivers/journal_baselines/dual_active/evaluate.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\dual_active\receivers.py,common/implementation/receivers/journal_baselines/dual_active/receivers.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\equal_risk\arms.py,common/implementation/receivers/journal_baselines/equal_risk/arms.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\equal_risk\evaluate_locked.py,common/implementation/receivers/journal_baselines/equal_risk/evaluate_locked.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\evaluate_paired.py,common/implementation/receivers/journal_baselines/evaluate_paired.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\adapt.py,common/implementation/receivers/journal_baselines/journal_single_task/adapt.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\capture_table5.py,common/implementation/receivers/journal_baselines/journal_single_task/capture_table5.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\commin.py,common/implementation/receivers/journal_baselines/journal_single_task/commin.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\compare_composed.py,common/implementation/receivers/journal_baselines/journal_single_task/compare_composed.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\composed_receivers\commin\selection.json,common/implementation/receivers/journal_baselines/journal_single_task/composed_receivers/commin/selection.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\composed_receivers\direct_preamble_matching\selection.json,common/implementation/receivers/journal_baselines/journal_single_task/composed_receivers/direct_preamble_matching/selection.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\evaluate.py,common/implementation/receivers/journal_baselines/journal_single_task/evaluate.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\fingerprint_readout.py,common/implementation/receivers/journal_baselines/journal_single_task/fingerprint_readout.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\iq_check.py,common/implementation/receivers/journal_baselines/journal_single_task/iq_check.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\iq_choice.json,common/implementation/receivers/journal_baselines/journal_single_task/iq_choice.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\low_snr_check.py,common/implementation/receivers/journal_baselines/journal_single_task/low_snr_check.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\semantic_2025.py,common/implementation/receivers/journal_baselines/journal_single_task/semantic_2025.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\semantic_guidance.py,common/implementation/receivers/journal_baselines/journal_single_task/semantic_guidance.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\semantic_preamble_comparison.py,common/implementation/receivers/journal_baselines/journal_single_task/semantic_preamble_comparison.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\journal_single_task\train.py,common/implementation/receivers/journal_baselines/journal_single_task/train.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\multiple_csi.py,common/implementation/receivers/journal_baselines/multiple_csi.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\results.json,common/implementation/receivers/journal_baselines/results.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\rf_baseline\compare.py,common/implementation/receivers/journal_baselines/rf_baseline/compare.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\rf_baseline\deepcrf.py,common/implementation/receivers/journal_baselines/rf_baseline/deepcrf.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\rf_baseline\holdout.py,common/implementation/receivers/journal_baselines/rf_baseline/holdout.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\rf_baseline\measurements.py,common/implementation/receivers/journal_baselines/rf_baseline/measurements.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\rf_baseline\restore_csi.py,common/implementation/receivers/journal_baselines/rf_baseline/restore_csi.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\rf_baseline\selected.json,common/implementation/receivers/journal_baselines/rf_baseline/selected.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\journal_baselines\semantic.py,common/implementation/receivers/journal_baselines/semantic.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\literature_conditions\experiment_conditions.py,common/implementation/receivers/literature_conditions/experiment_conditions.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\loss_weights\release.py,common/implementation/receivers/loss_weights/release.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\loss_weights\weights.lock.json,common/implementation/receivers/loss_weights/weights.lock.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\path_delay_sensitivity\paired_delay.py,common/implementation/receivers/path_delay_sensitivity/paired_delay.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\plain_system_controls\experiment.py,common/implementation/receivers/plain_system_controls/experiment.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\plain_system_controls\results\plan.json,common/implementation/receivers/plain_system_controls/results/plan.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\projected_rf_diffusion\__init__.py,common/implementation/receivers/projected_rf_diffusion/__init__.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\projected_rf_diffusion\calibrated_receiver.py,common/implementation/receivers/projected_rf_diffusion/calibrated_receiver.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\projected_rf_diffusion\evaluate.py,common/implementation/receivers/projected_rf_diffusion/evaluate.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\projected_rf_diffusion\holdout.py,common/implementation/receivers/projected_rf_diffusion/holdout.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\projected_rf_diffusion\main_table.py,common/implementation/receivers/projected_rf_diffusion/main_table.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\projected_rf_diffusion\receiver.py,common/implementation/receivers/projected_rf_diffusion/receiver.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\projected_rf_diffusion\results_report.py,common/implementation/receivers/projected_rf_diffusion/results_report.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\projected_rf_diffusion\verify_score.py,common/implementation/receivers/projected_rf_diffusion/verify_score.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\constrained_rf.py,common/implementation/receivers/real_capture_compatibility/constrained_rf.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\evaluate.py,common/implementation/receivers/real_capture_compatibility/evaluate.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\external_rf_verification.py,common/implementation/receivers/real_capture_compatibility/external_rf_verification.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\four_arm_capture.py,common/implementation/receivers/real_capture_compatibility/four_arm_capture.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\four_arm_local_match.py,common/implementation/receivers/real_capture_compatibility/four_arm_local_match.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\four_arm_local_match_results\events.csv,common/implementation/receivers/real_capture_compatibility/four_arm_local_match_results/events.csv
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\held_j4_pilot_match.py,common/implementation/receivers/real_capture_compatibility/held_j4_pilot_match.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\held_j4_pilot_match_results\site_frozen.json,common/implementation/receivers/real_capture_compatibility/held_j4_pilot_match_results/site_frozen.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\held_j4_pilot_match_results\site_whiteners.npz,common/implementation/receivers/real_capture_compatibility/held_j4_pilot_match_results/site_whiteners.npz
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\held_j4_site_match.py,common/implementation/receivers/real_capture_compatibility/held_j4_site_match.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\learned_preamble_metric.py,common/implementation/receivers/real_capture_compatibility/learned_preamble_metric.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\measured_missing.py,common/implementation/receivers/real_capture_compatibility/measured_missing.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\measured_review.py,common/implementation/receivers/real_capture_compatibility/measured_review.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\paired_distance_study.py,common/implementation/receivers/real_capture_compatibility/paired_distance_study.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\paired_symbol_verifier.py,common/implementation/receivers/real_capture_compatibility/paired_symbol_verifier.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\preamble_snr_audit.py,common/implementation/receivers/real_capture_compatibility/preamble_snr_audit.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\protocol.json,common/implementation/receivers/real_capture_compatibility/protocol.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\rf_site_adaptation.py,common/implementation/receivers/real_capture_compatibility/rf_site_adaptation.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\rf_site_calibration.py,common/implementation/receivers/real_capture_compatibility/rf_site_calibration.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\round_joint.py,common/implementation/receivers/real_capture_compatibility/round_joint.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\site_adaptation_results\local_calibration\frozen.json,common/implementation/receivers/real_capture_compatibility/site_adaptation_results/local_calibration/frozen.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\site_metric.py,common/implementation/receivers/real_capture_compatibility/site_metric.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\spectral_template_trial.py,common/implementation/receivers/real_capture_compatibility/spectral_template_trial.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\wavelet_transfer_trial.py,common/implementation/receivers/real_capture_compatibility/wavelet_transfer_trial.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\wifi_contrastive_holdout.py,common/implementation/receivers/real_capture_compatibility/wifi_contrastive_holdout.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\real_capture_compatibility\wifi_enrollment_adaptation.py,common/implementation/receivers/real_capture_compatibility/wifi_enrollment_adaptation.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\research\condition_combinations_3017\real_capture_compatibility\wifi_enrollment_results\events.jsonl,common/implementation/receivers/real_capture_compatibility/wifi_enrollment_results/events.jsonl
+D:\newTrust\algorithms\project\research\condition_combinations_3017\receiver_input_followup\trial.py,common/implementation/receivers/receiver_input_followup/trial.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\rf_projection_seven\experiment.py,common/implementation/receivers/rf_projection_seven/experiment.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\run.py,common/implementation/receivers/run.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\selected_background_additions\run_study.py,common/implementation/receivers/selected_background_additions/run_study.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\semantic_combined_guidance\direct_baseline.py,common/implementation/receivers/semantic_combined_guidance/direct_baseline.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\semantic_combined_guidance\report_combined.py,common/implementation/receivers/semantic_combined_guidance/report_combined.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\semantic_combined_guidance\run_combined.py,common/implementation/receivers/semantic_combined_guidance/run_combined.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\semantic_model_controls\evaluate.py,common/implementation/receivers/semantic_model_controls/evaluate.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\semantic_step_guidance\experiment.py,common/implementation/receivers/semantic_step_guidance/experiment.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\semantic_step_guidance\sampler.py,common/implementation/receivers/semantic_step_guidance/sampler.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\single_pilot_background\trial.py,common/implementation/receivers/single_pilot_background/trial.py
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\research\condition_combinations_3017\snr_operating_point\compact_8db.lock.json,common/implementation/receivers/snr_operating_point/compact_8db.lock.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\snr_operating_point\compact_8db.py,common/implementation/receivers/snr_operating_point/compact_8db.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\snr_operating_point\paired_8_10\first_gate_8db\calibration.json,common/implementation/receivers/snr_operating_point/paired_8_10/first_gate_8db/calibration.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\snr_operating_point\pilot_review.py,common/implementation/receivers/snr_operating_point/pilot_review.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\snr_operating_point\preamble_distance_gate.py,common/implementation/receivers/snr_operating_point/preamble_distance_gate.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\snr_operating_point\release_8db.py,common/implementation/receivers/snr_operating_point/release_8db.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\snr_operating_point\search.py,common/implementation/receivers/snr_operating_point/search.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\snr_operating_point\selected.lock.json,common/implementation/receivers/snr_operating_point/selected.lock.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\snr_operating_point\selected_8db.lock.json,common/implementation/receivers/snr_operating_point/selected_8db.lock.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\snr_operating_point\semantic_wiener.py,common/implementation/receivers/snr_operating_point/semantic_wiener.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\time_background\run_factorial.py,common/implementation/receivers/time_background/run_factorial.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\joint_training\four_method_site.py,common/implementation/receivers/training_steps/joint_training/four_method_site.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\joint_training\joint_fit.py,common/implementation/receivers/training_steps/joint_training/joint_fit.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\joint_training\local_distance_trial.py,common/implementation/receivers/training_steps/joint_training/local_distance_trial.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\joint_training\results\four_method_site\cutoffs.json,common/implementation/receivers/training_steps/joint_training/results/four_method_site/cutoffs.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\joint_training\results\four_method_site\registration.npz,common/implementation/receivers/training_steps/joint_training/results/four_method_site/registration.npz
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\joint_training\results\site_distance_registration.npz,common/implementation/receivers/training_steps/joint_training/results/site_distance_registration.npz
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\protocol.json,common/implementation/receivers/training_steps/protocol.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\results\historical_thresholds.json,common/implementation/receivers/training_steps/results/historical_thresholds.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\steps.lock.json,common/implementation/receivers/training_steps/steps.lock.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\training_steps\train_steps.py,common/implementation/receivers/training_steps/train_steps.py
+D:\newTrust\algorithms\project\research\condition_combinations_3017\trustsem_site_distance.lock.json,common/implementation/receivers/trustsem_site_distance.lock.json
+D:\newTrust\algorithms\project\research\condition_combinations_3017\实验参数冻结表.md,common/implementation/receivers/实验参数冻结表.md
+D:\newTrust\data\capture_codec\data\dataset_manifest.json,data/capture_codec/data/dataset_manifest.json
+D:\newTrust\data\capture_codec\data\images_manifest.csv,data/capture_codec/data/images_manifest.csv
+D:\newTrust\data\capture_codec\data\selected_rgb_uint8.npy,data/capture_codec/data/selected_rgb_uint8.npy
+D:\newTrust\data\capture_codec\model\model_config.json,data/capture_codec/model/model_config.json
+D:\newTrust\data\capture_codec\src\jscc_payload\__init__.py,data/capture_codec/src/jscc_payload/__init__.py
+D:\newTrust\data\capture_codec\src\jscc_payload\dataset.py,data/capture_codec/src/jscc_payload/dataset.py
+D:\newTrust\data\capture_codec\src\jscc_payload\decoder.py,data/capture_codec/src/jscc_payload/decoder.py
+D:\newTrust\data\capture_codec\src\jscc_payload\dispatch.py,data/capture_codec/src/jscc_payload/dispatch.py
+D:\newTrust\data\capture_codec\src\jscc_payload\encoder.py,data/capture_codec/src/jscc_payload/encoder.py
+D:\newTrust\data\capture_codec\src\jscc_payload\model.py,data/capture_codec/src/jscc_payload/model.py
+D:\newTrust\data\capture_codec\src\jscc_payload\pdu_protocol.py,data/capture_codec/src/jscc_payload/pdu_protocol.py
+D:\newTrust\data\capture_codec\src\jscc_payload\preprocess.py,data/capture_codec/src/jscc_payload/preprocess.py
+D:\newTrust\data\capture_inputs\payload.npz,data/capture_inputs/payload.npz
+D:\newTrust\data\capture_inputs\radio.npz,data/capture_inputs/radio.npz
+D:\newTrust\data\capture_inputs\references.npy,data/capture_inputs/references.npy
+D:\newTrust\data\capture_inputs\rounds.json,data/capture_inputs/rounds.json
+D:\newTrust\data\capture_inputs\train.npz,data/capture_inputs/train.npz
+D:\newTrust\data\cifar100\cifar-100-python.tar.gz,data/cifar100/cifar-100-python.tar.gz
+D:\newTrust\algorithms\project\tmp\TrustSem-data-upload\data.zip,data/wifi/data.zip
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\table03_snr8_four_arms.npz,records/inputs/ablation.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\表4步数选择\test.npz,records/inputs/architecture.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\等风险重跑_20261226\表6_8dB等风险\单槽严格最优\表6_30个单槽替换.csv,records/inputs/bands.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\等风险重跑_20261226\表6_8dB等风险\单槽严格最优\逐包记录\batch_012-406.npz,records/inputs/bands.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\等风险重跑_20261226\表6_8dB等风险\单槽严格最优\逐包记录\batch_013-406.npz,records/inputs/bands.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\等风险重跑_20261226\表6_8dB等风险\单槽严格最优\逐包记录\batch_014-406.npz,records/inputs/bands.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\等风险重跑_20261226\表6_8dB等风险\单槽严格最优\逐包记录\batch_072-406.npz,records/inputs/bands.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\实采\legal_rounds.csv,records/inputs/capture-legal.csv
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\research\condition_combinations_3017\real_capture_compatibility\results\image_metrics.csv,records/inputs/capture-reference.csv
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\实采\trustsem_scores.csv,records/inputs/capture-scores.csv
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\实采等风险重跑_20261226\per_round.csv,records/inputs/capture-scores.csv
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\seed_412188_snr0.npz,records/inputs/retest/seed_412188_snr0.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\seed_412188_snr2.npz,records/inputs/retest/seed_412188_snr2.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\seed_412188_snr4.npz,records/inputs/retest/seed_412188_snr4.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\seed_412188_snr6.npz,records/inputs/retest/seed_412188_snr6.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\seed_412188_snr8.npz,records/inputs/retest/seed_412188_snr8.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\seed_412189_snr0.npz,records/inputs/retest/seed_412189_snr0.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\seed_412189_snr2.npz,records/inputs/retest/seed_412189_snr2.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\seed_412189_snr4.npz,records/inputs/retest/seed_412189_snr4.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\seed_412189_snr6.npz,records/inputs/retest/seed_412189_snr6.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\seed_412189_snr8.npz,records/inputs/retest/seed_412189_snr8.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr0.npz,records/inputs/simulation/packets_snr0.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr10.npz,records/inputs/simulation/packets_snr10.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr12.npz,records/inputs/simulation/packets_snr12.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr14.npz,records/inputs/simulation/packets_snr14.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr16.npz,records/inputs/simulation/packets_snr16.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr18.npz,records/inputs/simulation/packets_snr18.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr2.npz,records/inputs/simulation/packets_snr2.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr20.npz,records/inputs/simulation/packets_snr20.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr22.npz,records/inputs/simulation/packets_snr22.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr24.npz,records/inputs/simulation/packets_snr24.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr4.npz,records/inputs/simulation/packets_snr4.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr6.npz,records/inputs/simulation/packets_snr6.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\packets_snr8.npz,records/inputs/simulation/packets_snr8.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\表4步数选择\latency.json,records/inputs/timing.json
+D:\newTrust\results\training\validation_trace.json,records/inputs/training.json
+D:\newTrust\records\upstream\dual_wavelet_lab\physical_route\LICENSE_PWCDiff,records/upstream/dual_wavelet_lab/physical_route/LICENSE_PWCDiff
+D:\newTrust\records\upstream\dual_wavelet_lab\upstream\diffll\LICENSE,records/upstream/dual_wavelet_lab/upstream/diffll/LICENSE
+D:\newTrust\records\upstream\dual_wavelet_lab\upstream\gdp\LICENSE,records/upstream/dual_wavelet_lab/upstream/gdp/LICENSE
+D:\newTrust\records\upstream\dual_wavelet_lab\upstream\gesco\LICENSE,records/upstream/dual_wavelet_lab/upstream/gesco/LICENSE
+D:\newTrust\records\upstream\dual_wavelet_lab\upstream\ibrff\README.md,records/upstream/dual_wavelet_lab/upstream/ibrff/README.md
+D:\newTrust\records\upstream\dual_wavelet_lab\upstream\mage\LICENSE,records/upstream/dual_wavelet_lab/upstream/mage/LICENSE
+D:\newTrust\records\upstream\dual_wavelet_lab\upstream\satiq\LICENSE,records/upstream/dual_wavelet_lab/upstream/satiq/LICENSE
+D:\newTrust\records\upstream\project\dual_wavelet_lab\upstream\diffll\LICENSE,records/upstream/project/dual_wavelet_lab/upstream/diffll/LICENSE
+D:\newTrust\records\upstream\project\dual_wavelet_lab\upstream\gdp\LICENSE,records/upstream/project/dual_wavelet_lab/upstream/gdp/LICENSE
+D:\newTrust\records\upstream\project\dual_wavelet_lab\upstream\gesco\LICENSE,records/upstream/project/dual_wavelet_lab/upstream/gesco/LICENSE
+D:\newTrust\records\upstream\project\dual_wavelet_lab\upstream\ibrff\README.md,records/upstream/project/dual_wavelet_lab/upstream/ibrff/README.md
+D:\newTrust\records\upstream\project\dual_wavelet_lab\upstream\mage\LICENSE,records/upstream/project/dual_wavelet_lab/upstream/mage/LICENSE
+D:\newTrust\records\upstream\project\dual_wavelet_lab\upstream\satiq\LICENSE,records/upstream/project/dual_wavelet_lab/upstream/satiq/LICENSE
+D:\newTrust\config\requirements-tested.txt,requirements.txt
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\结构与选带消融\packets.npz,records/inputs/design.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\结构与选带消融\parameters.json,records/inputs/design_sizes.json
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\结构与选带消融\training.pt,04-Output Data/checkpoints/design-controls-3500.pt
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\TrustSem_实验方案_定稿选带072-406_含表3b结构与选带消融.pdf,records/paper-with-design.pdf
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\结构与选带消融\table3b-design.csv,04-Output Data/table3b-design.csv
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\TrustSem_实验方案_定稿选带072-406_表3三项设计逐项累计消融_RF组合消融.pdf,records/paper.pdf
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\表3逐项累计\ablation-chain.npz,records/inputs/ablation-chain.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\表3逐项累计\chain-controls-3500.pt,04-Output Data/checkpoints/chain-controls-3500.pt
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\表3逐项累计\table3-module-ablation.csv,04-Output Data/table3-module-ablation.csv
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\表3添加顺序\ablation-grouped.npz,records/inputs/ablation-grouped.npz
+C:\Users\zhf\Desktop\ZHNAGYU\code_代码0918\2-Gen-Transitive-Wavelet-PLA-final\output\定稿选带072-406\表2至表4\表3添加顺序\grouped-controls-3500.pt,04-Output Data/checkpoints/grouped-controls-3500.pt

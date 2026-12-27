@@ -1,0 +1,164 @@
+{
+  "schema": 2,
+  "training_seeds": [
+    1701,
+    2879
+  ],
+  "default": "567",
+  "steps": {
+    "codec": 3800,
+    "rf": 2575,
+    "diffusion_adaptation": 567,
+    "post_crop": 0
+  },
+  "selection_basis": "User selected the measured development winner after independent confirmation",
+  "protocol_default": "legacy",
+  "runtime_source_transitions": {
+    "default_receiver.py": {
+      "previous": "5147b014f4461ec31e13f65e1abb6b23f2ee589d168889327f0ebda8c3163426",
+      "active": "34fff5f09caa40f85c5064b93d1e7392bedf03e61e3e4d6288f987f9e7e945ba"
+    },
+    "compact_inputs/factory.py": {
+      "previous": "3ff68a9029e5314f3d8454f09e23389fc621d697dce1c2930307e7a24dd44af3",
+      "active": "0381fe7189bcaf9c0a95042c5a2229e82c9eb26b7968ad16556607057409a735"
+    }
+  },
+  "validation_minimum_steps": {
+    "codec": 3800,
+    "rf": 2575,
+    "diffusion_adaptation": 549,
+    "post_crop": 0
+  },
+  "validation_minima": {
+    "codec": {
+      "noisy": {
+        "step": 4000,
+        "loss": 0.0051676850610723095
+      },
+      "clean": {
+        "step": 3950,
+        "loss": 0.002429304178804159
+      },
+      "total": {
+        "step": 3800,
+        "loss": 0.005788137515385945
+      }
+    },
+    "rf": {
+      "ce": {
+        "step": 525,
+        "loss": 0.5635725756486257
+      },
+      "pair": {
+        "step": 3125,
+        "loss": 0.09786802530288696
+      },
+      "cov": {
+        "step": 2850,
+        "loss": 0.004744600659857194
+      },
+      "total": {
+        "step": 2575,
+        "loss": 0.6502831975618998
+      }
+    },
+    "diffusion": {
+      "velocity": {
+        "step": 549,
+        "loss": 0.556202221247885
+      },
+      "image": {
+        "step": 504,
+        "loss": 0.004914931655447516
+      },
+      "identity": {
+        "step": 567,
+        "loss": 0.07915557005132237
+      },
+      "total": {
+        "step": 549,
+        "loss": 0.5755584902233547
+      }
+    }
+  },
+  "development_winner": "567",
+  "confirmation_paired": {
+    "gained": 415,
+    "lost": 202,
+    "net": 213,
+    "by_receiver": {
+      "18200": 22,
+      "18201": 23,
+      "18202": -5,
+      "18203": 6,
+      "18204": -28,
+      "18205": 40,
+      "18206": 14,
+      "18207": 20,
+      "18208": 10,
+      "18209": 39,
+      "18210": 38,
+      "18211": 12,
+      "18212": 10,
+      "18213": 3,
+      "18214": 17,
+      "18215": -8
+    }
+  },
+  "selected_files_sha256": {
+    "protocol.json": "ff29a49b1e773c499e36ce9db9b318c7019805e80f069236916f9251bebd7e99",
+    "train_steps.py": "c0b119a5a187c9c1acef8326f0127bc247e9dda86ae4753f6035e9a6ea2636bc",
+    "compare.py": "ebdf6e6826190320458d1158056b7cf0159059cec8b923c112dce7a6b2199281",
+    "release.py": "075a57ef1d4219f0b2d3d0fc722de7e5193b2d30eb78041537ec5cf8a4967f94",
+    "verify.py": "012796a379139f3b8e2d32939b30c9a72f26410feb669cde9273c0d8e192ec1f",
+    "results/codec.json": "12a5ff80240a4c47b5b7274e908fd9992da2016b55fd8442cac9eae658e79298",
+    "results/rf.json": "1535c579377e51fc35158462ef53ce4a74c2be5f224c3b7ace94c72a7e81319d",
+    "results/diffusion.json": "b762d46e3359acb27ff170b34d9a56344a99744e8e0657d6e77819cbba2ab7ce",
+    "results/image_manifest.json": "93514aece7e26cb9cb475dee4d8f0b45cd36a243e05e0ffde82cd2c900e2ce04",
+    "results/historical_thresholds.json": "d4e85b149bce1635c1195c532cb109f037aa33b737e6afa7be1b665f04a4b931",
+    "results/selection.json": "453cac932b2375bb19ad7b67865d88b8fa1a7f96c57fdf5f63145d0a4399d18e",
+    "results/decision.json": "390a951caddeedb311993251796e89f25b92fa30b6aa5664a0561be70bab8977",
+    "results/development.json": "7e8729bfaf5b94ee3bab94031ccdee42e69bd9c770f112d65c07cc7d20e651b3",
+    "results/development_cells.json": "97a51c8ef673b51293209118e96f3339221c43021d295bfcb25769fe7ee04798",
+    "results/confirmation.json": "c12dd28903b5a63ad91e101a2eb4b2fa6bdbd6f6810c873cf23c3c5e5cbf06cf",
+    "results/confirmation_cells.json": "eb81803a0976e7bbd94dd552c2938920ae68c96a2a8ef9009dd219f48ac0fd6d",
+    "results/codec.pt": "5b803ab2bcbf3cfc1a5bdc405dfafbadbf89dd2c017dfc912523ede475c84dac",
+    "results/rf.pt": "95f131738ac53ed59b9db0ef84fc387a5c664302ad4c091c64f0377aef77309a",
+    "results/candidates/model_1701_549.pt": "0b87b2bd7c7df91cb5d473a1c42b508befdc651f33ea87470eb457b0f355dd46",
+    "results/candidates/model_2879_549.pt": "f54b80cd2678842352f03df01ab2f6d0e1277994907ca6b09cb98eb562057201",
+    "results/candidates/model_1701_567.pt": "341fb46c8a03a161c0b412b30683220e9a3637753928a64233cef7c41a524c5c",
+    "results/candidates/model_2879_567.pt": "8b4833bd32c738c30f8546fcd40650c0ddfe55e891949507976ffab9f5bab980"
+  },
+  "inherited_backbones_sha256": "e2137a01c3d376b461713e860427005b70ba1a40667c63e10db2853852fb4031",
+  "inherited_base_release_sha256": "53d63d69ca42b7787da049fd106a88cfbe52562c9ff219d3a2a0a1afa03f7f76",
+  "historic_training_bands": [
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      2,
+      7
+    ]
+  ],
+  "inference_bands": [
+    [
+      0,
+      1,
+      7
+    ],
+    [
+      4,
+      5,
+      7
+    ]
+  ],
+  "inference": {
+    "reverse_steps": 8,
+    "candidates": 2,
+    "semantic_gdp_attempts": 16,
+    "rf_score_updates_max": 10
+  }
+}

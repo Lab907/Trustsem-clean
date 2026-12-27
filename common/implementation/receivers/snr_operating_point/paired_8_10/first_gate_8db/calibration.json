@@ -1,0 +1,171 @@
+{
+  "snr_db": 8,
+  "calibration_receivers": [
+    40,
+    41,
+    42,
+    43
+  ],
+  "aggregation": "per method and seed, maximum of the four receiver-specific sixth-highest valid first-stage scores",
+  "first_gate_budget_per_receiver": 5,
+  "unknown_per_receiver": 256,
+  "comparison": "strict >",
+  "review_calibration_snr_db": 7.9,
+  "counts": {
+    "1701": {
+      "direct": {
+        "unknown": 1024,
+        "accepted": 5,
+        "eligible": 1024,
+        "accepted_by_receiver": {
+          "40": 5,
+          "41": 0,
+          "42": 0,
+          "43": 0
+        },
+        "sixth_score_by_receiver": {
+          "40": -0.12925297021865845,
+          "41": -0.2654195725917816,
+          "42": -0.21468813717365265,
+          "43": -0.1806216537952423
+        }
+      },
+      "dual_mean": {
+        "unknown": 1024,
+        "accepted": 7,
+        "eligible": 1024,
+        "accepted_by_receiver": {
+          "40": 5,
+          "41": 0,
+          "42": 0,
+          "43": 2
+        },
+        "sixth_score_by_receiver": {
+          "40": -0.15552851557731628,
+          "41": -0.28066056966781616,
+          "42": -0.2279088944196701,
+          "43": -0.19311344623565674
+        }
+      },
+      "dual_gaussian": {
+        "unknown": 1024,
+        "accepted": 6,
+        "eligible": 1024,
+        "accepted_by_receiver": {
+          "40": 5,
+          "41": 0,
+          "42": 0,
+          "43": 1
+        },
+        "sixth_score_by_receiver": {
+          "40": -0.1401984840631485,
+          "41": -0.29060083627700806,
+          "42": -0.2354270964860916,
+          "43": -0.19115981459617615
+        }
+      },
+      "full": {
+        "unknown": 1024,
+        "accepted": 6,
+        "eligible": 1024,
+        "accepted_by_receiver": {
+          "40": 5,
+          "41": 0,
+          "42": 0,
+          "43": 1
+        },
+        "sixth_score_by_receiver": {
+          "40": -0.10683727264404297,
+          "41": -0.19882336258888245,
+          "42": -0.17894971370697021,
+          "43": -0.12278600037097931
+        }
+      }
+    },
+    "2879": {
+      "direct": {
+        "unknown": 1024,
+        "accepted": 5,
+        "eligible": 1024,
+        "accepted_by_receiver": {
+          "40": 5,
+          "41": 0,
+          "42": 0,
+          "43": 0
+        },
+        "sixth_score_by_receiver": {
+          "40": -0.12925297021865845,
+          "41": -0.2654195725917816,
+          "42": -0.21468813717365265,
+          "43": -0.1806216537952423
+        }
+      },
+      "dual_mean": {
+        "unknown": 1024,
+        "accepted": 5,
+        "eligible": 1024,
+        "accepted_by_receiver": {
+          "40": 5,
+          "41": 0,
+          "42": 0,
+          "43": 0
+        },
+        "sixth_score_by_receiver": {
+          "40": -0.1508123278617859,
+          "41": -0.29007014632225037,
+          "42": -0.22452183067798615,
+          "43": -0.19485433399677277
+        }
+      },
+      "dual_gaussian": {
+        "unknown": 1024,
+        "accepted": 7,
+        "eligible": 1024,
+        "accepted_by_receiver": {
+          "40": 5,
+          "41": 0,
+          "42": 0,
+          "43": 2
+        },
+        "sixth_score_by_receiver": {
+          "40": -0.15322087705135345,
+          "41": -0.28506699204444885,
+          "42": -0.2303222268819809,
+          "43": -0.20143289864063263
+        }
+      },
+      "full": {
+        "unknown": 1024,
+        "accepted": 6,
+        "eligible": 1024,
+        "accepted_by_receiver": {
+          "40": 5,
+          "41": 0,
+          "42": 0,
+          "43": 1
+        },
+        "sixth_score_by_receiver": {
+          "40": -0.10683727264404297,
+          "41": -0.19882336258888245,
+          "42": -0.17894971370697021,
+          "43": -0.12278600037097931
+        }
+      }
+    }
+  },
+  "score_cuts": {
+    "1701": {
+      "direct": -0.12925297021865845,
+      "dual_mean": -0.15552851557731628,
+      "dual_gaussian": -0.1401984840631485,
+      "full": -0.10683727264404297
+    },
+    "2879": {
+      "direct": -0.12925297021865845,
+      "dual_mean": -0.1508123278617859,
+      "dual_gaussian": -0.15322087705135345,
+      "full": -0.10683727264404297
+    }
+  },
+  "trustsem_only_distance_squared_max": 102.9502685546875
+}

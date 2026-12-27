@@ -1,0 +1,11 @@
+{
+  "method": "diff16",
+  "explicit_timestep": false,
+  "registration_background_dimension": 515,
+  "selected_weight_key": "background",
+  "parent_configuration": "active_method.json",
+  "weights": {
+    "1701": "2245f11560768e0b5719e1f65477ea06124bf016bb603da35f1e44735444c05e",
+    "2879": "0344bc48c9502272b8be84712b37963e46597a321e210022175976571e25c8ef"
+  }
+}

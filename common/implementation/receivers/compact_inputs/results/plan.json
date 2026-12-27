@@ -1,0 +1,64 @@
+{
+  "arms": [
+    "original",
+    "full108",
+    "drop7",
+    "drop57",
+    "drop7_refit",
+    "drop57_refit"
+  ],
+  "seeds": [
+    1701,
+    2879
+  ],
+  "snrs": [
+    5,
+    15,
+    25
+  ],
+  "steps": 108,
+  "development": [
+    9300,
+    9301,
+    9302,
+    9303,
+    9304,
+    9305,
+    9306,
+    9307
+  ],
+  "confirmation": [
+    19300,
+    19301,
+    19302,
+    19303,
+    19304,
+    19305,
+    19306,
+    19307,
+    19308,
+    19309,
+    19310,
+    19311,
+    19312,
+    19313,
+    19314,
+    19315
+  ],
+  "tx": 360000,
+  "hardware": 1728311,
+  "image_seed": 1728312,
+  "limits": {
+    "joint_pp": 0.1,
+    "psnr_db": 0.03,
+    "rf_mse_relative": 0.02
+  },
+  "quality_mse": 0.014662153320387006,
+  "hashes": {
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\dual_branch.lock.json": "73dbae7455e952c44f1ccca48e8db363360bf9a0f02605fce60b0ce11c2989ed",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\compact_inputs\\experiment.py": "705bf8ea66cf7a7fc28a4f91863d58307855f2acf7c3c5ce4d61bc878261e437",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\compact_inputs\\model.py": "c458a929201621614ce109db8844dea3e057d767c1212299e196f27a1b938725",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\compact_inputs\\factory.py": "15e0f159da2f32ed3eaa297a179244b9a283dc83e756518fef231e03ad375de2"
+  },
+  "rule": "On development prefer the fewest inputs meeting absolute joint loss <=0.10 percentage points, mean PSNR loss <=0.03 dB, and mean legal RF MSE increase <=2% relative to original and the equally adapted full model (for 108-step arms). Within width choose highest joint count, then lowest RF MSE. Confirm ONLY that selected candidate against the same references on new receivers, with identical RF decisions. Criteria are empirical engineering tolerances."
+}

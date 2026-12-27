@@ -1,0 +1,87 @@
+"""Load or verify the frozen dual-branch receiver used in the four-method main table."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+LOCK = HERE / "dual_branch.lock.json"
+
+
+def verify_files(root, files):
+    for name, expected in files.items():
+        path = root / name
+        h = hashlib.sha256()
+        with path.open("rb") as stream:
+            for block in iter(lambda: stream.read(1 << 20), b""):
+                h.update(block)
+        if h.hexdigest() != expected:
+            raise ValueError(f"Frozen file has changed: {path}")
+
+
+def load_default(training_seed):
+    """Construct the exact research receiver; the caller supplies one of its two seeds."""
+    lock = json.loads(LOCK.read_text(encoding="utf8"))
+    if training_seed not in lock["training_seeds"]:
+        raise ValueError(f"Choose a frozen training seed from {lock['training_seeds']}")
+    verify_files(HERE, lock["receiver_files"])
+    if __package__:
+        from .projected_rf_diffusion import CalibratedProjectedReceiver
+        from .projected_rf_diffusion.receiver import f
+    else:
+        from projected_rf_diffusion import CalibratedProjectedReceiver
+        from projected_rf_diffusion.receiver import f
+    verify_files(f.common.ROOT, lock["physical_files"])
+    receiver = CalibratedProjectedReceiver(training_seed)
+    expected_cuts = {int(snr):t for snr,t in lock["rf_thresholds"][str(training_seed)].items()}
+    if (receiver.thresholds != expected_cuts or receiver.candidates != lock["candidates"]
+            or receiver.corrections != lock["semantic_terminal_updates_per_candidate"]
+            or receiver.model.hide_time == lock["explicit_timestep"]
+            or f.BANDS.pick != [lock["semantic_bands"],lock["rf_bands"]]
+            or f.BANDS.stable != lock["reference_bands"]):
+        raise ValueError("Loaded receiver differs from the frozen configuration")
+    return receiver
+
+
+def check(replay=False):
+    lock = json.loads(LOCK.read_text(encoding="utf8"))
+    verify_files(HERE, lock["evidence_files"])
+    receivers = {sd:load_default(sd) for sd in lock["training_seeds"]}
+    if replay:
+        # Use the same full batch as the main table. Compare both models to saved results.
+        import numpy as np
+        import torch
+        from unittest.mock import patch
+        from projected_rf_diffusion.receiver import f, study
+        from rf_projection_seven import experiment as previous
+
+        plan = f.read(previous.OUT / "plan.json")
+        rx, snr = plan["fresh"][0], 5
+        with patch.multiple(previous.prev.prior, OUT=previous.OUT, RX=plan["fresh"]):
+            images = previous.prev.prior.fresh_images()[:37]
+        link = f.common.get_link()
+        previous.base.d.last.prev.paired.extend_link(
+            link, plan["hardware_seed"], plan["new_tx"]+16*len(plan["fresh"]), plan["fresh"][-1]+1)
+        ids = torch.arange(13,device=study.e.DEV)+plan["new_tx"]
+        nonce = 6000000 + rx*1000 + snr*2
+        with torch.no_grad():
+            for sd, receiver in receivers.items():
+                support,_ = study.e.acquire(link,receiver.codec.encode(images[:5].repeat(5,1,1,1)),
+                                             ids[:5].repeat_interleave(5),rx,snr,nonce)
+                bg = receiver.enrollment_background(support,link.estimator.raw)
+                query = images[5:].repeat(13,1,1,1)
+                obs,_ = study.e.acquire(link,receiver.codec.encode(query),ids.repeat_interleave(32),rx,snr,nonce+1)
+                result = receiver.receive(obs,support.bands,ids[:5].tolist(),snr,sd*10000+rx*100+snr,bg)
+                with np.load(HERE/"projected_rf_diffusion/results/semantic_gdp_pair/replay"/f"{rx}_{snr}_{sd}.npz") as z:
+                    for key,field in (("score","score"),("winner_index","winner"),("valid","valid"),("accepted","accept")):
+                        np.testing.assert_array_equal(result[key].cpu().numpy(),z[field])
+                    mse = (result["image"][:160]-query[:160]).square().mean((1,2,3))
+                    np.testing.assert_array_equal(mse.cpu().numpy(),z["g16_mse"])
+        print(f"Replayed RX{rx} at {snr} dB for both seeds: 832 authentication records and 320 legal image errors matched.")
+    print("Verified the frozen receiver, both checkpoints, six RF thresholds and the main table.")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--replay",action="store_true",help="Also replay a main-table batch for each model seed")
+    check(parser.parse_args().replay)

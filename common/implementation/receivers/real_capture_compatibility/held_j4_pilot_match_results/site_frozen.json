@@ -1,0 +1,461 @@
+{
+  "held": [
+    4,
+    5
+  ],
+  "train_tx_rx": [
+    1,
+    2,
+    3
+  ],
+  "sites": {
+    "5": {
+      "gallery": [
+        {
+          "rx": 5,
+          "tx": 1,
+          "source": 1,
+          "block": 0,
+          "layout": "spread",
+          "fragment": 0
+        },
+        {
+          "rx": 5,
+          "tx": 1,
+          "source": 5,
+          "block": 216,
+          "layout": "spread",
+          "fragment": 12
+        },
+        {
+          "rx": 5,
+          "tx": 1,
+          "source": 10,
+          "block": 410,
+          "layout": "spread",
+          "fragment": 26
+        },
+        {
+          "rx": 5,
+          "tx": 1,
+          "source": 15,
+          "block": 503,
+          "layout": "spread",
+          "fragment": 40
+        },
+        {
+          "rx": 5,
+          "tx": 1,
+          "source": 20,
+          "block": 781,
+          "layout": "spread",
+          "fragment": 54
+        },
+        {
+          "rx": 5,
+          "tx": 2,
+          "source": 1,
+          "block": 0,
+          "layout": "spread",
+          "fragment": 0
+        },
+        {
+          "rx": 5,
+          "tx": 2,
+          "source": 5,
+          "block": 230,
+          "layout": "spread",
+          "fragment": 13
+        },
+        {
+          "rx": 5,
+          "tx": 2,
+          "source": 10,
+          "block": 518,
+          "layout": "spread",
+          "fragment": 27
+        },
+        {
+          "rx": 5,
+          "tx": 2,
+          "source": 15,
+          "block": 806,
+          "layout": "spread",
+          "fragment": 40
+        },
+        {
+          "rx": 5,
+          "tx": 2,
+          "source": 20,
+          "block": 1092,
+          "layout": "spread",
+          "fragment": 54
+        }
+      ],
+      "fit_j3": [
+        275,
+        293,
+        311,
+        329,
+        330,
+        348,
+        366,
+        384,
+        385,
+        403,
+        421,
+        439,
+        440,
+        458,
+        476,
+        494,
+        495,
+        513,
+        531,
+        549,
+        550,
+        568,
+        586,
+        604,
+        605,
+        623,
+        641,
+        659
+      ],
+      "cal_j3": [
+        660,
+        678,
+        696,
+        714,
+        715,
+        733,
+        751,
+        769,
+        770,
+        781,
+        786,
+        804,
+        805,
+        823,
+        841,
+        859,
+        860,
+        878,
+        896,
+        914,
+        915,
+        932,
+        950,
+        967,
+        968,
+        986,
+        997,
+        1015,
+        1016,
+        1034,
+        1052,
+        1070
+      ],
+      "view": "repeat",
+      "trials": {
+        "mirror": {
+          "radius": 2.316875722968079,
+          "min_tar": 0.0,
+          "mean_tar": 0.2,
+          "separation": 0.4785714285714286
+        },
+        "guard": {
+          "radius": 3.955904658653647,
+          "min_tar": 0.4,
+          "mean_tar": 0.5,
+          "separation": 0.7
+        },
+        "shape": {
+          "radius": 2.1176558232150735,
+          "min_tar": 0.6,
+          "mean_tar": 0.8,
+          "separation": 0.8928571428571429
+        },
+        "repeat": {
+          "radius": 2.9563443436805477,
+          "min_tar": 0.8,
+          "mean_tar": 0.8,
+          "separation": 0.9928571428571429
+        },
+        "distortion": {
+          "radius": 3.3601502386627327,
+          "min_tar": 0.6,
+          "mean_tar": 0.7,
+          "separation": 0.725
+        },
+        "shape_distortion": {
+          "radius": 3.337916102212925,
+          "min_tar": 0.6,
+          "mean_tar": 0.7,
+          "separation": 0.775
+        },
+        "all": {
+          "radius": 2.8665401435873012,
+          "min_tar": 0.6,
+          "mean_tar": 0.7,
+          "separation": 0.85
+        },
+        "oscillator": {
+          "radius": 4.785760704535272,
+          "min_tar": 0.2,
+          "mean_tar": 0.5,
+          "separation": 0.6
+        },
+        "ripple": {
+          "radius": 1.9279988194235695,
+          "min_tar": 0.0,
+          "mean_tar": 0.4,
+          "separation": 0.43214285714285716
+        },
+        "waveform": {
+          "radius": 2.4580387547856404,
+          "min_tar": 0.0,
+          "mean_tar": 0.4,
+          "separation": 0.65
+        },
+        "repeat_guard": {
+          "radius": 2.9414810215551763,
+          "min_tar": 0.6,
+          "mean_tar": 0.7,
+          "separation": 0.9428571428571428
+        }
+      },
+      "cuts": {
+        "local": -0.7140925803552707,
+        "gabor": -0.021203569945274697,
+        "ratio_triplet": -0.02762725992871511
+      },
+      "calibration_false": 0
+    },
+    "6": {
+      "gallery": [
+        {
+          "rx": 6,
+          "tx": 1,
+          "source": 1,
+          "block": 0,
+          "layout": "spread",
+          "fragment": 0
+        },
+        {
+          "rx": 6,
+          "tx": 1,
+          "source": 5,
+          "block": 2209,
+          "layout": "spread",
+          "fragment": 13
+        },
+        {
+          "rx": 6,
+          "tx": 1,
+          "source": 10,
+          "block": 4969,
+          "layout": "spread",
+          "fragment": 27
+        },
+        {
+          "rx": 6,
+          "tx": 1,
+          "source": 15,
+          "block": 7726,
+          "layout": "spread",
+          "fragment": 40
+        },
+        {
+          "rx": 6,
+          "tx": 1,
+          "source": 20,
+          "block": 10487,
+          "layout": "spread",
+          "fragment": 54
+        },
+        {
+          "rx": 6,
+          "tx": 2,
+          "source": 1,
+          "block": 0,
+          "layout": "spread",
+          "fragment": 0
+        },
+        {
+          "rx": 6,
+          "tx": 2,
+          "source": 5,
+          "block": 2206,
+          "layout": "spread",
+          "fragment": 13
+        },
+        {
+          "rx": 6,
+          "tx": 2,
+          "source": 10,
+          "block": 4965,
+          "layout": "spread",
+          "fragment": 27
+        },
+        {
+          "rx": 6,
+          "tx": 2,
+          "source": 15,
+          "block": 7726,
+          "layout": "spread",
+          "fragment": 40
+        },
+        {
+          "rx": 6,
+          "tx": 2,
+          "source": 20,
+          "block": 10487,
+          "layout": "spread",
+          "fragment": 54
+        }
+      ],
+      "fit_j3": [
+        2745,
+        2763,
+        2781,
+        2799,
+        3295,
+        3313,
+        3331,
+        3349,
+        3845,
+        3863,
+        3881,
+        3899,
+        4394,
+        4412,
+        4430,
+        4448,
+        4944,
+        4962,
+        4980,
+        4998,
+        5494,
+        5512,
+        5530,
+        5548,
+        6044,
+        6062,
+        6080,
+        6098
+      ],
+      "cal_j3": [
+        6593,
+        6611,
+        6629,
+        6647,
+        7143,
+        7161,
+        7179,
+        7197,
+        7693,
+        7711,
+        7729,
+        7747,
+        8242,
+        8260,
+        8278,
+        8296,
+        8790,
+        8808,
+        8826,
+        8844,
+        9340,
+        9358,
+        9376,
+        9394,
+        9890,
+        9908,
+        9926,
+        9944,
+        10440,
+        10458,
+        10476,
+        10494
+      ],
+      "view": "waveform",
+      "trials": {
+        "mirror": {
+          "radius": 1.3285616980431227,
+          "min_tar": 0.0,
+          "mean_tar": 0.0,
+          "separation": 0.44642857142857145
+        },
+        "guard": {
+          "radius": 2.5770503066608197,
+          "min_tar": 0.0,
+          "mean_tar": 0.1,
+          "separation": 0.3607142857142857
+        },
+        "shape": {
+          "radius": 1.558143380714673,
+          "min_tar": 0.4,
+          "mean_tar": 0.5,
+          "separation": 0.6
+        },
+        "repeat": {
+          "radius": 3.0593702151487823,
+          "min_tar": 0.6,
+          "mean_tar": 0.6,
+          "separation": 0.6642857142857143
+        },
+        "distortion": {
+          "radius": 1.8879300064484033,
+          "min_tar": 0.2,
+          "mean_tar": 0.2,
+          "separation": 0.38571428571428573
+        },
+        "shape_distortion": {
+          "radius": 1.6608712819449378,
+          "min_tar": 0.4,
+          "mean_tar": 0.5,
+          "separation": 0.5
+        },
+        "all": {
+          "radius": 1.6503786507960547,
+          "min_tar": 0.2,
+          "mean_tar": 0.4,
+          "separation": 0.4
+        },
+        "oscillator": {
+          "radius": 1.4083224615022152,
+          "min_tar": 0.2,
+          "mean_tar": 0.30000000000000004,
+          "separation": 0.4714285714285714
+        },
+        "ripple": {
+          "radius": 1.008989255257421,
+          "min_tar": 0.4,
+          "mean_tar": 0.4,
+          "separation": 0.4
+        },
+        "waveform": {
+          "radius": 1.2051169496346115,
+          "min_tar": 0.6,
+          "mean_tar": 0.6,
+          "separation": 0.7
+        },
+        "repeat_guard": {
+          "radius": 2.413235998891755,
+          "min_tar": 0.4,
+          "mean_tar": 0.4,
+          "separation": 0.5821428571428572
+        }
+      },
+      "cuts": {
+        "local": -1.2051169496346115,
+        "gabor": -0.0992309298931736,
+        "ratio_triplet": -0.020991375788635247
+      },
+      "calibration_false": 0
+    }
+  },
+  "white_sha256": "1cc6a6ba2d1250a053de816bd39baa4374afaffddec5df8c65b59d4b373483e2",
+  "archive": "0c96973c858aeefd29e170695ac5066615a28407cd085dca1923a40bf4eeabec"
+}

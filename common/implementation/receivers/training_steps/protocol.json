@@ -1,0 +1,22 @@
+{
+  "question": "Select reproducible training durations for the 512-real compact dual-branch receiver, and measure each individual validation loss minimum.",
+  "seeds": [1701, 2879],
+  "training_rx": [10, 11, 12, 13, 14, 15],
+  "loss_validation_rx": [16, 17, 18, 19, 20, 21],
+  "codec_grid": {"start": 0, "end": 4000, "step": 25},
+  "rf_grid": {"start": 0, "end": 3200, "step": 25},
+  "diffusion_grid": {"start": 0, "end": 648, "step": 9},
+  "raw_loss_selection": "Report the earliest minimum on the measured grid. Select the upstream checkpoint for each backbone by its original weighted validation objective. For diffusion rank validation losses averaged over both seeds, using the selected backbones.",
+  "downstream_candidates": "Original frozen receiver, and the selected upstream checkpoints with the best checkpoint for each of the three diffusion losses, weighted diffusion loss, historical 108-step budget, and longest tested diffusion duration (deduplicate).",
+  "calibration": "For changed backbones, use historical receivers 40-43 with the original enrollment and query packets, threshold = maximum of their 6th highest valid unknown scores per SNR using the selected inference RF bands. Original keeps its deployment thresholds.",
+  "development_receivers": 8,
+  "confirmation_receivers": 16,
+  "snr_db": [5, 15, 25],
+  "samples_per_rx_snr": "5 enrolled identities, 5 supports each, 32 query pictures shared by 5 known and 8 unknown identities. Both seeds reuse packets.",
+  "end_to_end_rule": "On development, require at least incumbent frozen joint count and at most incumbent frozen unknown count. Among eligible candidates maximize matched-risk joint (at most 5/256 unknown per cell), then frozen joint, then fewer unknown accepts, then fewer training steps; retain incumbent on an exact tie. Single independent confirmation, no reselection. Promote only if frozen joint improves, frozen unknown accepts do not rise, and matched joint does not decline versus incumbent on confirmation. Otherwise lock incumbent as system default and the loss-minimum recipe as a research comparison.",
+  "hardware_seed_dev": 81351731,
+  "hardware_seed_confirm": 81351732,
+  "image_seed": 81351733,
+  "image_partitions": "Official CIFAR-100 test file only for development and confirmation, disjoint by hash between stages; exclude all images in the 6400-image training bank and the first 256 test images. Historical data alone for calibration. Original published table is not used for selection.",
+  "unchanged": "512 real payload, original training losses and optimizer, historical target-band training, current inference bands (0,1,7)/(4,5,7), 2 candidates x 8 denoising steps and 16 terminal GDP attempts each; RF guarded at most 10 score updates. GDP and score protection are inference iterations."
+}

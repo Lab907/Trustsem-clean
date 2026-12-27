@@ -1,0 +1,48 @@
+{
+  "schema_version": "2.0-rgb",
+  "checkpoint_file": "full_rgb_snr20_awgn.pth",
+  "checkpoint_sha256": "81d69af3641a4dcc33ef881b35dce55f8c8f4307002e7d261f4b884989ecec27",
+  "checkpoint_type": "full RGBJSCC state_dict; encoder and decoder jointly trained",
+  "input": {
+    "dtype": "float32",
+    "shape": [
+      3,
+      32,
+      32
+    ],
+    "range": [
+      0.0,
+      1.0
+    ],
+    "preprocessing": "RGB uint8 HWC -> contiguous CHW -> /255; no grayscale"
+  },
+  "encoder": {
+    "in_ch": 3,
+    "hidden": 128,
+    "channel_ch": 16,
+    "output_shape": [
+      16,
+      32,
+      32
+    ]
+  },
+  "decoder": {
+    "out_ch": 3,
+    "hidden": 256,
+    "use_csi": true,
+    "output_shape": [
+      3,
+      32,
+      32
+    ]
+  },
+  "normalization": "scale=sqrt(max(mean(raw_latent**2),1e-6)); normalized=raw/scale",
+  "complex_mapping": "(normalized[2m]+1j*normalized[2m+1])/sqrt(2)",
+  "flatten_order": "C:[pair,y,x]",
+  "payload_complex_count": 8192,
+  "payload_wire_dtype": "little-endian complex64",
+  "payload_wire_bytes": 65536,
+  "color_mode": "RGB",
+  "training_provenance": "runs/rgb_training/training_config.json",
+  "physical_rf_validation": "NOT PERFORMED; neural AWGN reconstruction only"
+}

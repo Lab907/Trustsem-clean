@@ -1,0 +1,9 @@
+{
+  "arm": "drop57",
+  "eligible": [
+    "drop7",
+    "drop57",
+    "drop7_refit",
+    "drop57_refit"
+  ]
+}

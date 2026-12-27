@@ -1,0 +1,26 @@
+{
+  "entry_point": "default_receiver.load_default",
+  "snr_db": 7.9,
+  "seeds": [1701, 2879],
+  "base": "compact_inputs.release/drop57",
+  "compact_release_sha256": "53d63d69ca42b7787da049fd106a88cfbe52562c9ff219d3a2a0a1afa03f7f76",
+  "semantic_bands": [1, 2, 4],
+  "rf_bands": [1, 2, 7],
+  "rf_score_threshold": -0.14591026306152344,
+  "distance_squared_max": 102.9502685546875,
+  "gate_file": "selected_gate.pt",
+  "gate_sha256": "da590a42f8b563b8dcb0d0e998ffa3e85457205a58cdbf6f2897c95ebf575e7f",
+  "review_source_sha256": "93361c6c1759d129f209ea7dd7798e00c8ad4df420329beec825e7fea4def0ed",
+  "results_file": "preamble_distance/results.json",
+  "results_sha256": "cc72339d8b51d79d92fbd0db9171dcef146ba1fd4c2f07be86536e3e1f038ae9",
+  "runtime_source_transitions": {
+    "default_receiver.py": {
+      "previous": "34fff5f09caa40f85c5064b93d1e7392bedf03e61e3e4d6288f987f9e7e945ba",
+      "active": "7051c9593a30c69fcf44dd145678a66cfca34c2cce98e0fc316a0b61f88f109b"
+    },
+    "compact_inputs/factory.py": {
+      "previous": "0381fe7189bcaf9c0a95042c5a2229e82c9eb26b7968ad16556607057409a735",
+      "active": "6f3bbc3de0d66c17e684499d7a8819a5c7dd7f1bfa0a15f80aaf63a80162adf4"
+    }
+  }
+}

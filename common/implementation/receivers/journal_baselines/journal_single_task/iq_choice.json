@@ -1,0 +1,11 @@
+{
+  "selected": "distance",
+  "validation": {
+    "cos": 1516,
+    "ratio": 1432,
+    "distance": 1552,
+    "dratio": 1444
+  },
+  "envelope_best": 604,
+  "primary": "MSCBAM-DDPM-IQ"
+}

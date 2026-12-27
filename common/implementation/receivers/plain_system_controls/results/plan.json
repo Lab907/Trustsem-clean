@@ -1,0 +1,64 @@
+{
+  "seeds": [
+    1701,
+    2879
+  ],
+  "snrs": [
+    5,
+    15,
+    25
+  ],
+  "fit": [
+    40,
+    41,
+    42,
+    43
+  ],
+  "test": [
+    5200,
+    5201,
+    5202,
+    5203,
+    5204,
+    5205,
+    5206,
+    5207,
+    5208,
+    5209,
+    5210,
+    5211,
+    5212,
+    5213,
+    5214,
+    5215
+  ],
+  "quality_mse": 0.014662153320387006,
+  "bands": [
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      2,
+      7
+    ]
+  ],
+  "hardware": 963713,
+  "tx": 103008,
+  "primary": "Replace semantic generator, leave RF at direct input in the two plain baselines. Full system and direct rows use the published predictions.",
+  "secondary": "Permit independent baseline predictions for both branches; fit each learned RF method on the four historical receivers using the original rule.",
+  "training": "From each family's pre-projection full base. Same two 108-step historical stages, same episode seeds, targets from unprojected observations, background 515 in stage 2. No RF projection input/output or observation correction.",
+  "hashes": {
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\plain_system_controls\\experiment.py": "8d79612c537062444e8e5624693f41526758d3dd2b4eea14cca9b285b5b3b325",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\rf_projection_seven\\results\\images.json": "3149df6848fa9cedef7a9a0620ef95d6a30a165c3ef1e7386cb341122d172ec7",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\rf_projection_seven\\results\\plan.json": "10db84ff015b3223bfb8deaf8dcb22422b4005ff2a4bc33b3ff7bd64cc1179cc",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\rf_projection_seven\\results\\thresholds.json": "967c32f19116af114008878221b881acdfd84b01383ff6f933cdd944215f9665",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\rf_projection_seven\\results\\summary.json": "49ac1fa9660165d7ac57f1ea74beb1737ce4027227d59fdf1eae1392e4843573",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\2-Gen-Transitive-Wavelet-PLA-final\\research\\condition_combinations_3017\\semantic_model_controls\\results\\summary.json": "89d35642e45796c4b771c77f71e35e7d8e687cecdc6ce1a34f1206355460a678",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\physical_route\\band_rule_lock_20261207\\fixed_suite\\c69dc80ca4f2\\policy.json": "ee195799955952cf72232a71b5dbe35de0ddfd486566e5d519caa34d8984f289",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\physical_route\\band_rule_lock_20261207\\fixed_suite\\c69dc80ca4f2\\models_1701.pt": "58b6632310fcdb2a927f19f26a9d7994fe022a3b3c5d50f36456b4e29675077e",
+    "C:\\Users\\zhf\\Desktop\\ZHNAGYU\\code_代码0918\\dual_wavelet_lab\\physical_route\\band_rule_lock_20261207\\fixed_suite\\c69dc80ca4f2\\models_2879.pt": "4aa66039784f7865175c931bf55bb2063a86ac5a8ef4e76f6d7348554e25cd5d"
+  }
+}

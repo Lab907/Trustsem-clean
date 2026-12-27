@@ -1,0 +1,154 @@
+{
+  "entry_point": "default_receiver.load_default",
+  "receiver_class": "projected_rf_diffusion.CalibratedProjectedReceiver",
+  "method": "Fixed RF pilot projection with score-preserving RF diffusion; conditional semantic diffusion with terminal GDP",
+  "training_seeds": [
+    1701,
+    2879
+  ],
+  "snr_db": [
+    5,
+    15,
+    25
+  ],
+  "registered_identities": 5,
+  "support_packets_per_identity": 5,
+  "semantic_bands": [
+    1,
+    2,
+    4
+  ],
+  "rf_bands": [
+    1,
+    2,
+    7
+  ],
+  "reference_bands": [
+    [
+      4
+    ],
+    [
+      1
+    ]
+  ],
+  "input_context": "Target I/Q after fixed projection, observed reference bands, RF support-band mean, coarse spatial RGB, gated channel estimate, log noise power, bounded RF pilot direction, 515-dimensional enrollment background",
+  "registration_background_dimension": 515,
+  "explicit_timestep": false,
+  "candidates": 2,
+  "reverse_schedule": [
+    59,
+    51,
+    42,
+    34,
+    25,
+    17,
+    8,
+    0
+  ],
+  "semantic_guidance_during_sampling": 0,
+  "semantic_terminal_updates_per_candidate": 16,
+  "semantic_aggregation": "Average the two terminally corrected residuals",
+  "relative_rms_cap": 0.75,
+  "rf_initial_strengths": [
+    1.0,
+    0.5,
+    0.25,
+    0.125
+  ],
+  "rf_score_updates_max": 10,
+  "rf_rule": "Rescore actual RF coefficients. Require exact score, winning identity and validity equal to fixed projection, otherwise return fixed projection for that packet.",
+  "rf_accept": "Unique winner and score strictly above the frozen threshold for the seed and SNR stratum",
+  "rf_thresholds": {
+    "1701": {
+      "5": -0.15888917446136475,
+      "15": -0.15496258437633514,
+      "25": -0.14810922741889954
+    },
+    "2879": {
+      "5": -0.15888917446136475,
+      "15": -0.15496258437633514,
+      "25": -0.14810922741889954
+    }
+  },
+  "quality_mse_max": 0.014662153320387006,
+  "primary_controls": [
+    "direct",
+    "dual_mean",
+    "dual_gaussian"
+  ],
+  "receiver_files": {
+    "active_method.json": "0428b3fe5bd43d286738818a2ee1667c10ef1e5553c53c3cf7aface3ea5d11da",
+    "active_receiver.py": "675cba76f6c5f07ae60d522a48423f315c60aba5a2da13f770dce504b6b578c4",
+    "combine_receivers/run_pair.py": "f0fcd9488ef374fe2c748295d1301b11e77638aa973d2942297652763301aedb",
+    "correction_budget/sweep.py": "6a09c0e3502058015763fb6fd2d3f48bcfb48d339607a6674cb3e959c254fcd7",
+    "cost_selection/select_method.py": "9cebd5156cd5aa6221ede1abd197a35a15ffb43abd6820a620bf82f3f1496c92",
+    "current_receiver.json": "814059d8433b6b24abed1c4eebdedec82acc25bf9875e63c9d1f059f1083d3ac",
+    "current_receiver.py": "a53b3f413f4f59a09efb838fb7f66cf21c09208417f44f11b38ee542f2f77529",
+    "default_receiver.py": "a11a00e7dd0dbc31f7f743cfcf8c173ef2ecb9092500fe61e9dc7662fa107741",
+    "design.py": "48cfa8fac81f7649346977cd1954ca603e0383b4c20439f154457999acbfaff4",
+    "factorial_inputs/design_train.py": "d27b9e22f2553c48836ba2229eb26776996d05bb182eeb02d200a1a2620c6b52",
+    "fixed_projection_gdp/results/plan.json": "16c6eeabd574aaff99f6f5638c1811a2f9c6a688aa6e6716224107f5fccbec49",
+    "fixed_projection_gdp/results/thresholds.json": "ee844c05fde383356a4b58b9579bdc96eb6654382be36d76dec8504aeff40c89",
+    "fixed_projection_gdp/results/weights_1701.pt": "02df0e70ab27b606bddb255289018dec834ab13f1af9bb5ced68746eb1a42c23",
+    "fixed_projection_gdp/results/weights_2879.pt": "2169b8b34333bad3d58f6ac43c9c4f2e0393b3cc9994b4a5f380693258b8e535",
+    "fixed_projection_gdp/run_fixed.py": "14eaa197642e4a35ba58d890d4d012ea751957c697209b88acfa1b1e82ad1bdb",
+    "full_timestep/trial.py": "096404caa688c2a331fe79f840e1f4e5cf4df63b3536e29672e39a2ad92bc1de",
+    "input_budget_search/search.py": "3d1c954b4c62b898412d3ec7171d129e38a3ef0bd0226fe6eac5620161f38bdf",
+    "literature_conditions/experiment_conditions.py": "47950172d1d1786cae2e47d643635ab434c7658e0aefe0eb6305080b4b7cd399",
+    "projected_rf_diffusion/__init__.py": "42d919b1665b4bbe53b529eb4a55d9cfa20f238a07117c38dda1ebf5f4f89d9d",
+    "projected_rf_diffusion/calibrated_receiver.py": "b3909798e987fd832c08e5604a5f5309901bc153425a4895f486091b2ad43760",
+    "projected_rf_diffusion/receiver.py": "79da21f94fc14f212cebb273ae5aeb87f002cdd1fc059674feb2d5bf0170dd4e",
+    "receiver_input_followup/trial.py": "39548f09ae39aa8390ae5e93b4ef8c6279f818d07cd12914d9b0a8567cdc7979",
+    "run.py": "e37b37bedb7c72c7efbc8d30408b7051e959a121d91117b3c6bfa35b7508b26c",
+    "semantic_combined_guidance/direct_baseline.py": "22de37c406e34b76addc71db1c916f0a2d40ab7bda04e0a3a2ae336e439fc10c",
+    "semantic_combined_guidance/report_combined.py": "a8aec0070f597ecc6e7ceaf3832b7bfab6ecebddc5015002da2c946bbc9c00e3",
+    "semantic_combined_guidance/run_combined.py": "4c1d59c5e191de77c4470a630e7ad4501a7f4ffad564cafd6ec0bd0b545a1501",
+    "semantic_step_guidance/sampler.py": "cd3f18ea3943f6764f3e14adbd7732070f0c9e4a5f08c2e052124b509acd52b5",
+    "single_pilot_background/trial.py": "74e6bd5ce3d4fd5c9df67dfd7a53c6ad364931978dacf4e18c36f5891a847263",
+    "time_background/results/weights_1701.pt": "2245f11560768e0b5719e1f65477ea06124bf016bb603da35f1e44735444c05e",
+    "time_background/results/weights_2879.pt": "0344bc48c9502272b8be84712b37963e46597a321e210022175976571e25c8ef",
+    "time_background/run_factorial.py": "1b05f3d576bd1e2a433fcec94629b5c02bb5119705814dcf2800828fe4ae273d"
+  },
+  "physical_files": {
+    "foundation.py": "87f9e54715d871822cec89ee5c77b5963ba9b7718d2665214aa6fbebff444212",
+    "generators.py": "188b38fde5318379189cf260e76b31db46ecc4dded333d2370440e7ebd4d9f3e",
+    "paper_kernels.py": "eeb7a43cf77f36c51d23311cb590223f96c3ee32c4f0edc13e35c478eb9a37da",
+    "physical_route/__init__.py": "f357cc81105336b9768e3576ba8f56904bc251c3b8b9ada5bed388b431d2815a",
+    "physical_route/band_rule_lock_20261207/fixed_suite/c69dc80ca4f2/policy.json": "ee195799955952cf72232a71b5dbe35de0ddfd486566e5d519caa34d8984f289",
+    "physical_route/band_rule_lock_20261207/results/winning_profile.json": "095ea9ec6cb25a3c7eda8b2496352e23da3cc1d7b25ed86d7ea8f649d2f724c9",
+    "physical_route/condition_retest_3017/experiment.py": "6186640744e3665964dfa4695e0152b97ebd0203f70416f60a7989f58863af5f",
+    "physical_route/condition_retest_3017/full_context_results/historical_features.pt": "d43846a9248edaae953dca114d0a047bac4aa6f8cd2ceb5b735d1bf5194d0779",
+    "physical_route/condition_retest_3017/plan.json": "cd248ac491be84763e19147bd43ae7440a42f67b4ed2c3798bab0ce0ea960448",
+    "physical_route/model.py": "c30390d20cae17cf7b18978323b3096bcfb56c8597eb6194f565160f7f54cc23",
+    "physical_route/pwc_gate.py": "49014c1bc61569fa417d2f072b449ad139bac5be5104f61731ed4612c830d0d2",
+    "physical_route/receiver.py": "a1add7ad1881b627329958568df61d07f5fe84d21d92782b4c180c163b10ce24",
+    "physical_route/route.json": "1b707d09edeffa692295f1603523af6ca86e5f024231f7f3b735da8d9d16a459",
+    "protocol.json": "0e2f864d3a309f3d2ba9fb84e6a255ee3462648b0c1eb7fbf5de6b1a726ce236",
+    "radio.py": "4d1b5f69fc8c25aa21cda6447785fed1d09748c7ce7c17374195459ccf6a8509",
+    "results/receivers.pt": "e2137a01c3d376b461713e860427005b70ba1a40667c63e10db2853852fb4031",
+    "scoring.py": "dec6b3543b450dbbc02ce91840998d584a45e6377d435723fc56edf60f1165a6"
+  },
+  "evidence_files": {
+    "plain_system_controls/results/plan.json": "e6d037b688625295ee98292e6f1d441db789b9687b94396b2bc66d10b449d731",
+    "plain_system_controls/results/summary.json": "a72fd3371aede851f6dd6ce4713406fd7e611d6b0ffb2cdda9732bb420b4b817",
+    "projected_rf_diffusion/main_table.py": "fa831438697e5b1a18954b6298a746d9badef96e9ebb9159cee88cbc1944ec97",
+    "projected_rf_diffusion/results/calibrated/REPORT.md": "be95e470c917d33e007c4cac10a550284dc6b454bf06435f7f3b350d68a77840",
+    "projected_rf_diffusion/results/holdout/REPORT.md": "6048f27e962b5464847553d752cee083c21b913c1653a3e9114ad777b43fc46b",
+    "projected_rf_diffusion/results/main_table/REPORT.md": "dc71f893e4dbb6053b6c1cc9d5e52c3cea3392c26153849163524096520c162e",
+    "projected_rf_diffusion/results/main_table/summary.json": "ab9fd5018de2dc6d483f6b56343739740c206e7cb24b8261941ea061129ba4b3",
+    "projected_rf_diffusion/results/semantic_gdp_pair/replay/5200_5_1701.npz": "cd1f399f59413c43288674a48afd5046e1f7c449dd821e0ac2f29821004d4c47",
+    "projected_rf_diffusion/results/semantic_gdp_pair/replay/5200_5_2879.npz": "d3c88071a057e19dc981890325464fd6c6e819be75d183ab88a4b87a504d17f2",
+    "projected_rf_diffusion/results/semantic_gdp_pair/REPORT.md": "ce65ef1a3165aa5f303ff0c7ff3e92dd72df10de291238ba167422ed1c1c4c84",
+    "rf_projection_seven/results/images.json": "3149df6848fa9cedef7a9a0620ef95d6a30a165c3ef1e7386cb341122d172ec7",
+    "rf_projection_seven/results/plan.json": "10db84ff015b3223bfb8deaf8dcb22422b4005ff2a4bc33b3ff7bd64cc1179cc",
+    "projected_rf_diffusion/dual_control_table.py": "df25438c6a5b49bcaa74e0ab010983d342bfe22f9c573de85896dd132fbb06f5",
+    "projected_rf_diffusion/results/dual_control_table/REPORT.md": "26cc370288a147b2a526e8dda92209f1e9e4766e262685a0e6641e67cbf207bc",
+    "projected_rf_diffusion/results/dual_control_table/summary.json": "406f1276fe1b68397e7128f48a528dd1f50924a46346454aa32c9310efaa4b24",
+    "plain_system_controls/experiment.py": "8d79612c537062444e8e5624693f41526758d3dd2b4eea14cca9b285b5b3b325",
+    "plain_system_controls/results/thresholds.json": "d947245982040211b91c129d370565d2e794592687fb25db629cf3ce3cb5374b",
+    "plain_system_controls/results/weights_1701.pt": "3ac77ce812969b98e5a857990217023e7549fb83b3443e63981f28a9ca5145d5",
+    "plain_system_controls/results/weights_2879.pt": "677da1310a535cd3775bc1da667a73328689b3a4fb91f837426a02085e0b7bc4",
+    "projected_rf_diffusion/results/semantic_gdp_pair/verification.json": "d78f0b8e940df7f0a928431fd941b17fc09e23744a5d578552b67de2119e5075"
+  },
+  "primary_table": "projected_rf_diffusion/results/dual_control_table/REPORT.md"
+}

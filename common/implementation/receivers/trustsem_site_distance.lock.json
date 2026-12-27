@@ -1,0 +1,65 @@
+{
+  "algorithm": "receiver_local_template_distance",
+  "score": "negative_nearest_distance",
+  "pass": "finite_unique_winner_and_score_strictly_above_receiver_cutoff",
+  "metric_sha256": "7ed3c1c710ca6f19458d2d1a74afae1d8197c176f92653365aba777e81922486",
+  "simulation": {
+    "registration": "training_steps/joint_training/results/site_distance_registration.npz",
+    "sha256": "d14dd2423728917ba5e515dc862f04ab01d02531b8fca0a4d08fbf199c71caa9",
+    "score_min_exclusive": {
+      "33700": -2.0945081959113936,
+      "33701": -1.7415603710424667,
+      "33702": -1.7046908529880043,
+      "33703": -1.715795505537348,
+      "33704": -1.6733986846416056,
+      "33705": -1.673361993277915,
+      "33706": -1.8546788372042808,
+      "33707": -1.9674905725690024,
+      "33708": -1.641008898871506,
+      "33709": -2.0186534004289474,
+      "33710": -1.8547469598839006,
+      "33711": -1.7553806286202522,
+      "33712": -1.8308759325781403,
+      "33713": -1.759832815026444,
+      "33714": -1.8759850326265546,
+      "33715": -1.864299644336472
+    },
+    "training_checkpoint_sha256": "35c33a1f18038053731834c035d5dbb05c9cb00af0448f849b6a18e262ff11cd",
+    "subband_projection": "chapter_no_review/rf_low_snr_results/rf_subband.pt",
+    "subband_projection_sha256": "69b8b079891c049ef0c54dc96f3eb7483da09da38f9d0132a62470f4cd2c315d",
+    "feature_fields": [
+      "identity",
+      "subband"
+    ],
+    "route_max_snr_db": 6,
+    "calibration_snr_db": 8,
+    "development_whitening_rx": [
+      33000,
+      33001,
+      33002,
+      33003
+    ],
+    "background_fit_per_receiver": 28,
+    "background_cal_per_receiver": 32,
+    "test_seed": 412188
+  },
+  "capture": {
+    "registration": "real_capture_compatibility/four_arm_local_match_results/site_distance_registration.npz",
+    "sha256": "dfe202569fb38694518827a22335b43d98d0f6f9699157a97e6f29bec9a8b42d",
+    "score_min_exclusive": {
+      "5": -0.8801950252296887,
+      "6": -2.26
+    },
+    "feature_fields": {
+      "5": [
+        "repeat"
+      ],
+      "6": [
+        "shape",
+        "mirror",
+        "ripple"
+      ]
+    },
+    "threshold_source": "measured_receiver.lock.json:first_rf_cut_by_receiver"
+  }
+}

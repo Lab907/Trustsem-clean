@@ -1,0 +1,11 @@
+{
+  "profile": "random3017", "seeds": [1701,2879], "snr": [5,15,25],
+  "warm_start": "fixed_suite local for each family", "updates": 108, "batch": 64, "learning_rate": 0.00035,
+  "fit_rx": [40,41,42,43], "test_rx": [160,161,162,163,164,165,166,167],
+  "test_tx_starts": [704,720], "hardware_seed": 710317, "first_official_test_image": 8400,
+  "fit_cap": 0.02, "samples": 2, "reverse_steps": 8,
+  "arms": ["local","ll2","layout_rx","layout_air","time_iq","spectrum","channel","no_t","symbol_rx","symbol_oracle","tx_id_oov","snr_rx","snr_oracle","index","drift_rx","stats256","semantic512","donor768","background515","prior64","prior_permuted","proto_rx","proto_oracle"],
+  "post_processing": ["GDP off/on on identical local and archived full candidates"],
+  "comparison": "Within each family compare to local with the same updates. Diffusion specificity: compare paired increments versus Gaussian. Report actual FAR, both seeds and both cohorts; multiples are exploratory. Comparison of privileged or extra-channel data is separate.",
+  "policy": "Pre-fit each model separately on historical unknowns, strict greater-than, maximum receiver cutoff per seed/SNR. Reuse archived frozen image MSE. No threshold tuning on evaluation."
+}
